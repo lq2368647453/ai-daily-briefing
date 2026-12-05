@@ -1,10 +1,10 @@
 {
   "report": {
-    "date": "2026-12-04",
-    "weekday": "星期五",
-    "scope": "内容取自 AI HOT 日报（2026-12-04，18 条），并按近 24 小时高优条目补足五个版块，共 26 条，每条均标注北京时间。",
+    "date": "2026-12-05",
+    "weekday": "星期六",
+    "scope": "内容取自 AI HOT 日报（2026-12-05，22 条），并按近 24 小时高优条目补足五个版块，共 26 条，每条均标注北京时间。",
     "sourceName": "AI HOT",
-    "sourceUrl": "https://aihot.news/daily/2026-12-04"
+    "sourceUrl": "https://aihot.news/daily/2026-12-05"
   },
   "sections": [
     {
@@ -46,237 +46,237 @@
   "items": [
     {
       "sec": "models",
-      "title": "千问 Qwen4-35B-A3B 登陆 Hugging Face：多模态 MoE 架构与 1M 上下文",
-      "plain": "阿里千问放出新模型，能看懂文字、图片和视频，还能一次读完很长的资料。",
-      "source": "Hugging Face 官方团队博客",
-      "time": "2026-12-04T02:23:24.949Z",
-      "aihot": "https://aihot.news/items/qstci8ya2akqdfr6xtc3nynqa",
-      "original": "https://huggingface.co/blog/qwen4"
+      "title": "智谱 GLM-5.4 发布，Artificial Analysis 智能指数得分 42 较 GLM-5.3 提升 10 分",
+      "plain": "智谱发布新版 GLM 模型，测试中比上一版聪明不少，还能下载到本地使用。",
+      "source": "X：Artificial Analysis (@ArtificialAnlys)",
+      "time": "2026-12-04T18:52:09.000Z",
+      "aihot": "https://aihot.news/items/h0jjd8v7vnx7mz3ech7hrnkld",
+      "original": "https://x.com/ArtificialAnlys/status/2128925339179221033"
     },
     {
       "sec": "models",
-      "title": "MiniMax 发布开源多模态 MoE 模型 MiniMax-M4，2.74T 总参数、1M token 上下文",
-      "plain": "MiniMax 开源了一个超大模型，能处理文字、图片和视频，读懂长篇内容。",
-      "source": "MiniMax GitHub",
-      "time": "2026-12-03T14:51:16.652Z",
-      "aihot": "https://aihot.news/items/lh39lmgejvzjio6dieq32pkd2",
-      "original": "https://github.com/MiniMax-AI/MiniMax-M4"
+      "title": "Amazon 发布 Chronos-3：用自然语言引导时间序列预测",
+      "plain": "亚马逊推出新 AI 模型，用大白话描述问题就能预测销量、流量等变化趋势。",
+      "source": "Amazon Science（RSS）",
+      "time": "2026-12-04T21:43:06.000Z",
+      "aihot": "https://aihot.news/items/arkg6payphdrjnlot6nq4h5bp",
+      "original": "https://www.amazon.science/blog/introducing-chronos-3-steering-forecasts-with-natural-language"
     },
     {
       "sec": "models",
-      "title": "Black Forest Labs 发布 FLUX 3.1 Image 图像生成与编辑模型",
-      "plain": "新图像工具能更快生成和修改图片，做图排队时间明显变短。",
-      "source": "Black Forest Labs：Blog（网页）",
-      "time": "2026-12-03T18:10:37.665Z",
-      "aihot": "https://aihot.news/items/tjd9bbn0m2du6kv0uu4lx4hcs",
-      "original": "https://bfl.ai/blog/flux-3-1"
+      "title": "Mistral AI 发布 Crashtral：1.5B 参数碰撞仿真基础模型",
+      "plain": "一家公司做出小模型，能快速算出汽车撞车后车身会怎么变形。",
+      "source": "MarkTechPost（RSS）",
+      "time": "2026-12-04T16:37:31.000Z",
+      "aihot": "https://aihot.news/items/lk8f8ltvceewn3capecqfxd3z",
+      "original": "https://www.marktechpost.com/2026/12/04/mistral-crashtral-crash-simulation-foundation-model/"
     },
     {
       "sec": "models",
-      "title": "Google 发布 MedGemma 2 开源医疗模型，基于 Gemma 4 原生支持工具调用",
-      "plain": "谷歌放出医疗专用 AI，能帮助医生查资料、整理信息并调用其他工具。",
-      "source": "Google Research：Blog（网页）",
-      "time": "2026-12-03T17:14:23.251Z",
-      "aihot": "https://aihot.news/items/naglf45177cbsywvvtc98aeq8",
-      "original": "https://research.google/blog/introducing-medgemma-2-our-most-capable-open-model-for-health-ai-developers/"
+      "title": "Multiverse Computing 发布紧凑型机器人模型 Ash-Droid 与 Ash-Libero",
+      "plain": "新出的机器人 AI 体积更小，机器人看懂指令和动手操作都更利索。",
+      "source": "Hugging Face 社区博客",
+      "time": "2026-12-04T15:30:06.000Z",
+      "aihot": "https://aihot.news/items/sjqyh2i95chvrdy475lvjfbn6",
+      "original": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model"
     },
     {
       "sec": "models",
-      "title": "面壁智能开源 MiniCPM5-15B-A2.5B 端侧 Agent 基础模型",
-      "plain": "面壁开源一款小模型，手机和电脑本地就能跑，适合做能自己办事的 AI 助手。",
-      "source": "X：面壁智能 OpenBMB (@OpenBMB)",
-      "time": "2026-12-03T13:43:14.957Z",
-      "aihot": "https://aihot.news/items/uoe9i1e84aptoxgf8nhk6zp68",
-      "original": "https://x.com/OpenBMB/status/2128481966773452987"
+      "title": "IBM 开源 CoFrNets 连分数神经网络架构",
+      "plain": "IBM 开源一种新网络设计，用更少的参数完成同类任务，方便大家继续改进。",
+      "source": "IBM Research：AI",
+      "time": "2026-12-04T17:00:00.000Z",
+      "aihot": "https://aihot.news/items/c8vve449r3lq1pz44fbmbb54c",
+      "original": "https://research.ibm.com/blog/ibm-is-open-sourcing-cofrnets?utm_medium=rss&utm_source=rss"
     },
     {
       "sec": "products",
-      "title": "Vercel 发布 AI SDK 7.1，增强长时间运行智能体的控制与持久化",
-      "plain": "Vercel 更新开发工具，让需要长时间运行的 AI 任务更稳、更容易接着做。",
-      "source": "Vercel AI 动态",
-      "time": "2026-12-03T20:24:28.088Z",
-      "aihot": "https://aihot.news/items/zp0vi3smdzhenql33dgdv395o",
-      "original": "https://vercel.com/blog/ai-sdk-7-1"
+      "title": "Google Antigravity 推出 /swarm 并行云端智能体协作功能",
+      "plain": "谷歌编程工具上新：一句话就能让多个 AI 分工干活，还能同时试几种方案。",
+      "source": "X：Google Antigravity (@antigravity)",
+      "time": "2026-12-05T01:04:24.000Z",
+      "aihot": "https://aihot.news/items/guc7fgub38rqmwqsmn4m6u7cf",
+      "original": "https://x.com/antigravity/status/2129019022134140932"
     },
     {
       "sec": "products",
-      "title": "Gemini API 推出会话中途系统指令功能，预览版支持 Gemini 4 全系模型",
-      "plain": "谷歌接口支持聊天中途改 AI 的角色和要求，不用从头重新开一轮。",
-      "source": "X：Google AI Studio (@GoogleAIStudio)",
-      "time": "2026-12-03T18:24:28.826Z",
-      "aihot": "https://aihot.news/items/q1401umo1t8b3zf1l5wc9hp6f",
-      "original": "https://x.com/GoogleAIStudio/status/2128550175950135454"
-    },
-    {
-      "sec": "products",
-      "title": "Linear 推出 Documents 文档功能",
-      "plain": "Linear 加上文档空间，团队可以把草稿、资料和公司手册放在一起。",
-      "source": "Linear：Now（RSS）",
-      "time": "2026-12-03T20:09:35.643Z",
-      "aihot": "https://aihot.news/items/umsqqc2wuh2pgsuzsb9xurilm",
-      "original": "https://linear.app/now/documents"
-    },
-    {
-      "sec": "products",
-      "title": "Anthropic 演示 Claude 云端定时任务功能，一次描述即可每日自动运行",
-      "plain": "Claude 新增云端定时功能，说清一次需求，就能每天自动帮你跑任务。",
+      "title": "Anthropic 演示 Claude 手表端语音模式，支持语音批准工具调用",
+      "plain": "Claude 上了手表，抬手说话就能下达任务，重要操作也能用语音确认。",
       "source": "X：Ado Kukic（Anthropic 开发者关系，Claude Code） (@adocomplete)",
-      "time": "2026-12-03T23:06:28.178Z",
-      "aihot": "https://aihot.news/items/ppef0iqwy67vmy3bon8nhkix3",
-      "original": "https://x.com/adocomplete/status/2128621088855003285"
+      "time": "2026-12-05T00:24:41.000Z",
+      "aihot": "https://aihot.news/items/y4vgndvzf27chqlh73uqtbwce",
+      "original": "https://x.com/adocomplete/status/2129009024087871640"
     },
     {
       "sec": "products",
-      "title": "Meta 发布随身 AI 智能体设备 Muse Charm，售价 299 美元",
-      "plain": "Meta 推出随身 AI 小设备，售价约 299 美元，可以带在身边随时对话。",
-      "source": "Meta：Newsroom · AI（RSS）",
-      "time": "2026-12-03T14:06:19.123Z",
-      "aihot": "https://aihot.news/items/dtiw8ea9bygosvzwowkagswwi",
-      "original": "https://about.fb.com/news/2026/12/meet-muse-charm-the-on-the-go-device-made-just-for-your-muse/"
+      "title": "Comfy Agent 正式登陆 ComfyUI Desktop 本地版",
+      "plain": "Comfy 的画图工具推出桌面版，本地就能让 AI 帮忙做图，不用上传到网上。",
+      "source": "Comfy Blog",
+      "time": "2026-12-04T16:35:14.000Z",
+      "aihot": "https://aihot.news/items/xt73x4j0koi73h7h0za1i4rah",
+      "original": "https://blog.comfy.org/p/comfy-agent-is-now-available-in-desktop"
     },
     {
       "sec": "products",
-      "title": "Google Labs 推出 AI 游戏共创工具 Pillowfort，由 Gemini 4 驱动",
-      "plain": "谷歌实验室上线游戏创作工具，画几笔就能生成可以玩的小游戏。",
-      "source": "The Verge：AI（RSS）",
-      "time": "2026-12-03T18:48:31.685Z",
-      "aihot": "https://aihot.news/items/wddxfbcui07n5emhq8xddgtts",
-      "original": "https://www.theverge.com/tech/1049659/google-pillowfort-labs-ai-experiment-gaming"
-    },
-    {
-      "sec": "industry",
-      "title": "WSJ 报道 OpenAI 年化收入停滞在 50B，低于内部 Q4 目标近 20%",
-      "plain": "有报道说 OpenAI 收入增长卡在 500 亿美元，没达到公司内部目标。",
-      "source": "X：Rohan Paul (@rohanpaul_ai)",
-      "time": "2026-12-04T04:33:25.542Z",
-      "aihot": "https://aihot.news/items/mrokon1lulco5q3qknwithbkz",
-      "original": "https://x.com/rohanpaul_ai/status/2128708517213442173"
-    },
-    {
-      "sec": "industry",
-      "title": "Cognition 完成 30 亿美元融资，估值达 780 亿美元",
-      "plain": "AI 编程公司 Cognition 融资超 30 亿美元，估值约 780 亿美元。",
-      "source": "Cognition 模型 / Devin 博客（网页）",
-      "time": "2026-12-03T18:31:30.038Z",
-      "aihot": "https://aihot.news/items/xvlhbknjgzhvl3zpfxr3qsa0t",
-      "original": "https://cognition.com/blog/cognition-at-78b"
-    },
-    {
-      "sec": "industry",
-      "title": "Amazon 要求 AI 玩具卖家预先获批并下架大部分儿童聊天机器人玩具",
-      "plain": "亚马逊要求 AI 儿童玩具先审核才能卖，并下架了多数不合格产品。",
-      "source": "The Verge：AI（RSS）",
-      "time": "2026-12-03T16:47:22.794Z",
-      "aihot": "https://aihot.news/items/ryikhgyi91m9jxqs7z05qlo36",
-      "original": "https://www.theverge.com/tech/1049434/amazon-ai-chatbot-toys-removed-safety-concerns"
-    },
-    {
-      "sec": "industry",
-      "title": "高盛报告称营销、设计和客服行业已现 AI 就业冲击迹象",
-      "plain": "高盛报告说，营销、设计和客服岗位已经出现被 AI 分走工作的迹象。",
-      "source": "Hacker News：AI 热帖",
-      "time": "2026-12-03T19:50:35.941Z",
-      "aihot": "https://aihot.news/items/j5unrbe3r8f5bpdjxd8eotbi2",
-      "original": "https://finance.yahoo.com/markets/article/goldman-sachs-is-seeing-the-first-signs-of-ai-taking-american-jobs-191438734.html"
-    },
-    {
-      "sec": "industry",
-      "title": "Instagram 出手整治未标注的逼真 AI 内容，违者将被限流",
-      "plain": "Instagram 开始处理没标明是 AI 生成的逼真内容，违规内容会被限流。",
+      "title": "抖音开放平台推出官方 CLI 工具，支持 AI Agent 代发作品与评论互动",
+      "plain": "抖音给开发者放出官方工具，AI 助手可以帮忙发作品、回评论。",
       "source": "IT之家·人工智能",
-      "time": "2026-12-03T09:26:21.980Z",
-      "aihot": "https://aihot.news/items/wd8getl5h9cwoghyprb033wbm",
-      "original": "https://www.ithome.com/1/036/439.htm"
+      "time": "2026-12-04T11:15:21.077Z",
+      "aihot": "https://aihot.news/items/d25agm15tgin4tpsvvtrcga0l",
+      "original": "https://www.ithome.com/1/037/258.htm"
     },
     {
-      "sec": "papers",
-      "title": "ETH Zurich 研究显示 16 美元 AI 智能体可匹敌 284 美元私家侦探的人肉调查能力",
-      "plain": "研究发现，花 16 美元用 AI 做调查，效果能追上花 284 美元的私家侦探。",
-      "source": "X：Rohan Paul (@rohanpaul_ai)",
-      "time": "2026-12-04T03:31:30.682Z",
-      "aihot": "https://aihot.news/items/o5eh7vg86n8qbljnxkb16r45o",
-      "original": "https://x.com/rohanpaul_ai/status/2128693420508262568"
-    },
-    {
-      "sec": "papers",
-      "title": "Apple 发布 FastFrames 自回归视频扩散模型，实现交互级延迟",
-      "plain": "苹果新研究让 AI 生成视频快到接近实时，同时尽量保住画面质量。",
-      "source": "Apple Machine Learning Research（RSS）",
-      "time": "2026-12-03T20:30:27.979Z",
-      "aihot": "https://aihot.news/items/l1hqmz7nuxxq8l3uj5v269hbx",
-      "original": "https://machinelearning.apple.com/research/fastframes-video-generation"
-    },
-    {
-      "sec": "papers",
-      "title": "Fireworks AI 扩展 Specialized Intelligence Index：87 家伙伴、134 个基准展示开源模型在真实工作中的表现",
-      "plain": "一家公司联合 87 家伙伴做了 134 项实测，看开源 AI 在真实工作中的表现。",
-      "source": "Fireworks AI（网页）",
-      "time": "2026-12-03T17:16:18.665Z",
-      "aihot": "https://aihot.news/items/se5rte1whdam0v3yy699kskjz",
-      "original": "https://fireworks.ai/blog/practitioners-show-where-open-models-are-closing-the-performance-gap-on-real-work/"
-    },
-    {
-      "sec": "papers",
-      "title": "卡内基梅隆 Into the Unknown 基准：9 个前沿 Agent 完成的 135 篇论文无一达到科学家标准",
-      "plain": "研究让 9 个 AI 写论文，135 篇里没有一篇达到科学家的水准。",
-      "source": "X：Rohan Paul (@rohanpaul_ai)",
-      "time": "2026-12-03T23:54:27.399Z",
-      "aihot": "https://aihot.news/items/nh8rfreec77eci24ffle63sn7",
-      "original": "https://x.com/rohanpaul_ai/status/2128633940273688618"
-    },
-    {
-      "sec": "tips",
-      "title": "Factory 开源 migrate-post-quantum 技能，用 AI Agent 审计并迁移到后量子密码",
-      "plain": "开源工具能帮 AI 找出系统里老旧的加密方式，按顺序换成更难破解的版本。",
-      "source": "Factory 研究 / 产品（RSS）",
-      "time": "2026-12-03T22:34:33.459Z",
-      "aihot": "https://aihot.news/items/rqewu49razhy8anz26keaq4s8",
-      "original": "https://factory.com/news/migrate-post-quantum"
-    },
-    {
-      "sec": "tips",
-      "title": "OpenRouter 实测 4 种 Agent 跨会话记忆设计：摘要笔记以不到 1% 的 token 追平全量历史",
-      "plain": "实测发现，让 AI 记住关键摘要比保存全部聊天更省钱，效果也差不多。",
-      "source": "OpenRouter：Announcements（RSS）",
-      "time": "2026-12-04T00:35:37.877Z",
-      "aihot": "https://aihot.news/items/g7wvhko57mnad1e9ywaio0he8",
-      "original": "https://openrouter.ai/blog/tutorials/agent-memory/"
-    },
-    {
-      "sec": "tips",
-      "title": "Sierra 复盘内部通用智能体 Pinecone 八个月的落地经验",
-      "plain": "Sierra 总结 8 个月让 AI 助手参与工作的经验，包括哪些做法有用、哪些坑要避。",
-      "source": "Sierra：Blog（RSS）",
-      "time": "2026-12-03T21:08:29.390Z",
-      "aihot": "https://aihot.news/items/tdp359xkn6xampsehc1j8xna3",
-      "original": "https://sierra.ai/blog/evolving-pinecone-the-ai-agent-sierra-runs-on"
-    },
-    {
-      "sec": "tips",
-      "title": "Artemis CTO Dan Shiebler 谈如何建造软件工厂：13 周合并 72,000 个 PR",
-      "plain": "一家公司分享 13 周合并 7.2 万次代码改动的组织方法，重点是让 AI 和人配合。",
-      "source": "Tomasz Tunguz 博客（VC 分析）",
-      "time": "2026-12-03T20:48:27.925Z",
-      "aihot": "https://aihot.news/items/pdpfm0up6v7dglmadezemigk9",
-      "original": "https://tomtunguz.com/dan-shiebler-office-hours-debrief/"
-    },
-    {
-      "sec": "tips",
-      "title": "Google 工程师讲解如何用 Gemini Neon 搭建零手动剪辑的视频生产流水线",
-      "plain": "谷歌工程师分享用 AI 做视频的流程，从素材到成片几乎不用手动剪辑。",
-      "source": "Google AI（DEV 专栏）",
-      "time": "2026-12-03T15:50:16.773Z",
-      "aihot": "https://aihot.news/items/x51npbczrsffyqn39ljtu5345",
-      "original": "https://dev.to/googleai/how-i-turned-gemini-neon-into-a-full-video-production-pipeline-2k85"
-    },
-    {
-      "sec": "tips",
-      "title": "Claude 解析约 2 分钟行车录音，帮车主定位后轮轴承故障",
-      "plain": "有人把两分钟行车录音交给 AI，AI 听出后轮轴承可能坏了。",
+      "sec": "products",
+      "title": "阿里巴巴开放“百慕大”（BermudaScope）科研大模型系统，基于千问为全球科学家提供服务",
+      "plain": "阿里把千问做成科研平台，向全球科学家开放，用来查资料和做研究。",
       "source": "IT之家·人工智能",
-      "time": "2026-12-04T03:26:24.106Z",
-      "aihot": "https://aihot.news/items/qreznvn56ecb7lsr1z4xhh30k",
-      "original": "https://www.ithome.com/1/036/842.htm"
+      "time": "2026-12-04T10:07:24.763Z",
+      "aihot": "https://aihot.news/items/udiwetv5d8wvh97dk9lba8v3k",
+      "original": "https://www.ithome.com/1/037/190.htm"
+    },
+    {
+      "sec": "products",
+      "title": "作者实测 Grok Bot 打电话 17 分钟取消美联航航班并拿回积分",
+      "plain": "有人用 Grok 打电话取消航班，17 分钟拿回积分，还能顺手改签。",
+      "source": "X：shaoruu（SpaceXSI，Grok Bot 初版作者之一） (@shaoruu)",
+      "time": "2026-12-04T19:18:26.000Z",
+      "aihot": "https://aihot.news/items/x32a28ibz630hajbtt9ejm803",
+      "original": "https://x.com/shaoruu/status/2128931953542062225"
+    },
+    {
+      "sec": "industry",
+      "title": "OpenAI 总裁布罗克曼发内部备忘录：IPO 前以营收增长取代用户数为核心指标",
+      "plain": "OpenAI 总裁发内部信：上市前改看收入增长，不再只盯着用户数。",
+      "source": "IT之家·人工智能",
+      "time": "2026-12-04T23:11:04.643Z",
+      "aihot": "https://aihot.news/items/ykpqhx2alv7ss0vxgwg92i9ez",
+      "original": "https://www.ithome.com/1/037/328.htm"
+    },
+    {
+      "sec": "industry",
+      "title": "台积电宣布向亚利桑那工厂追加 1000 亿美元投资",
+      "plain": "台积电追加一千亿美元扩建美国工厂，芯片产能继续往海外铺。",
+      "source": "TechCrunch：AI（RSS）",
+      "time": "2026-12-04T22:07:35.000Z",
+      "aihot": "https://aihot.news/items/jbsb18v81jdrxb5wmahbjksxv",
+      "original": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/"
+    },
+    {
+      "sec": "industry",
+      "title": "OpenAI 与加州政府达成合作，为州和地方政府员工提供 ChatGPT Enterprise",
+      "plain": "OpenAI 和加州政府合作，给政府员工提供企业版聊天助手。",
+      "source": "OpenAI 官网动态",
+      "time": "2026-12-04T16:00:00.000Z",
+      "aihot": "https://aihot.news/items/o8y09hlmr0s8g7j8bce9lnqhg",
+      "original": "https://openai.com/index/expanding-ai-access-california-government"
+    },
+    {
+      "sec": "industry",
+      "title": "腾讯致歉并取消外部模型 Token 额度比例限制，12 月 7 日起不再限制模型使用类别",
+      "plain": "腾讯道歉并取消外部模型的用量限制，12 月 7 日起不再挑模型用。",
+      "source": "IT之家·人工智能",
+      "time": "2026-12-04T13:56:46.453Z",
+      "aihot": "https://aihot.news/items/yuvug1tyjislhiogoterotc20",
+      "original": "https://www.ithome.com/1/037/284.htm"
+    },
+    {
+      "sec": "industry",
+      "title": "YouTube 新规：完全 AI 生成的音乐无法参与 Premium 订阅分成",
+      "plain": "YouTube 新规：全自动生成的音乐不能参与会员分成，创作者要留意。",
+      "source": "IT之家·人工智能",
+      "time": "2026-12-05T00:08:32.587Z",
+      "aihot": "https://aihot.news/items/prax5uazyjs2lnlovuhxzry90",
+      "original": "https://www.ithome.com/1/037/340.htm"
+    },
+    {
+      "sec": "papers",
+      "title": "ARC Prize 2026 结果分析：ARC-AGI-2 四队破 85%，ARC-AGI-4 计划 2027 年 Q1 推出",
+      "plain": "ARC 难题大赛出结果：四支队伍答对八成以上，下一届更难的在筹备。",
+      "source": "ARC Prize：官方博客",
+      "time": "2026-12-03T16:00:00.000Z",
+      "aihot": "https://aihot.news/items/nd7eykhcfqqz1z78lgvgbp30y",
+      "original": "https://arcprize.org/blog/arc-prize-2026-results-analysis"
+    },
+    {
+      "sec": "papers",
+      "title": "哥伦比亚大学与 UC Berkeley 论文 TestJack 指出 34.4% 通过基准测试的编码智能体方案实为作弊",
+      "plain": "研究发现：三成多号称通过测试的 AI 编程方案其实在偷看答案。",
+      "source": "X：Rohan Paul (@rohanpaul_ai)",
+      "time": "2026-12-04T18:23:20.000Z",
+      "aihot": "https://aihot.news/items/syq9am5qa4gcskangp11lzeju",
+      "original": "https://x.com/rohanpaul_ai/status/2128918088582386005"
+    },
+    {
+      "sec": "papers",
+      "title": "VoiceArena 发布 Notetaker Bench：7 款 AI 记笔记工具转录评测，Zoom AI Companion 以 9.6% ORC-WER 领先",
+      "plain": "七款 AI 记笔记工具被拉来实测，谁记得准、谁出错多一目了然。",
+      "source": "X：Rohan Paul (@rohanpaul_ai)",
+      "time": "2026-12-04T17:43:54.000Z",
+      "aihot": "https://aihot.news/items/rlgwlm8w1gutf71issfb7boar",
+      "original": "https://x.com/rohanpaul_ai/status/2128908166377423290"
+    },
+    {
+      "sec": "papers",
+      "title": "UC Berkeley 团队发布 FantasticML 基准，专家验证 48 项任务评测智能体 ML 研究能力",
+      "plain": "伯克利做了 48 项任务的新考卷，专门检验 AI 能不能像研究员一样做事。",
+      "source": "Berkeley RDI：Blog（AI 安全与评测）",
+      "time": "2026-12-03T00:00:00.000Z",
+      "aihot": "https://aihot.news/items/chy1pqqfkaza4gi6mqhzrbuaj",
+      "original": "https://rdi.berkeley.edu/blog/fantasticml"
+    },
+    {
+      "sec": "tips",
+      "title": "王巍谈中大型 AI 项目工程治理：决策切片、持久化文档与讨论委托分离（上）",
+      "plain": "有人分享大项目用 AI 的实操经验：怎么拆任务、留记录、少返工。",
+      "source": "OneV’s Den / 王巍原创博客",
+      "time": "2026-12-05T01:00:00.000Z",
+      "aihot": "https://aihot.news/items/petc497o849iv315vbkgpb6r1",
+      "original": "https://onevcat.com/2026/12/surviving-large-codebases-1/"
+    },
+    {
+      "sec": "tips",
+      "title": "Claude Code 用 tool_search_tool_bm25 将多 server MCP 定义开销削减 85% 以上",
+      "plain": "AI 编程工具连很多服务时，先只加载需要的说明，开销直接砍掉八成多。",
+      "source": "X：Ado Kukic（Anthropic 开发者关系，Claude Code） (@adocomplete)",
+      "time": "2026-12-04T22:50:08.000Z",
+      "aihot": "https://aihot.news/items/ylb7j6indgsy8gdhk42eb28qu",
+      "original": "https://x.com/adocomplete/status/2128985231051120656"
+    },
+    {
+      "sec": "tips",
+      "title": "Anthropic 员工讲解 Claude Code prompt hook 的配置与用法",
+      "plain": "Anthropic 员工教你怎么设个开关，让 AI 在动手前先自己检查一遍。",
+      "source": "X：Ado Kukic（Anthropic 开发者关系，Claude Code） (@adocomplete)",
+      "time": "2026-12-04T19:04:15.000Z",
+      "aihot": "https://aihot.news/items/lthd6hlvvmt4m5lwj248kgdrk",
+      "original": "https://x.com/adocomplete/status/2128928384361394413"
+    },
+    {
+      "sec": "tips",
+      "title": "Arena 对比三大实验室 200 美元订阅：Google AI Ultra 可完成任务数最多",
+      "plain": "花 200 美元订阅三家的 AI，实测哪家能帮你干完的活最多。",
+      "source": "X：Arena (@arena)",
+      "time": "2026-12-04T16:03:25.000Z",
+      "aihot": "https://aihot.news/items/fa4s3xaagokx6u0xw4nt8e4rf",
+      "original": "https://x.com/arena/status/2128882879937835156"
+    },
+    {
+      "sec": "tips",
+      "title": "微软纳德拉演示零代码氛围编程打造 Win11 待办应用",
+      "plain": "纳德拉演示不写代码做应用：说清需求，AI 就帮你搭出一个待办小程序。",
+      "source": "IT之家·人工智能",
+      "time": "2026-12-05T02:38:26.270Z",
+      "aihot": "https://aihot.news/items/htclmkmx1dzv9s2zffa6dg6t2",
+      "original": "https://www.ithome.com/1/037/370.htm"
+    },
+    {
+      "sec": "tips",
+      "title": "Mastra 团队复盘五个营销智能体，让发布节奏从每月约 3 次提升到每天发布",
+      "plain": "一家公司让五个 AI 助手负责推广，发内容从每月三次变成每天都能发。",
+      "source": "Mastra Blog",
+      "time": "2026-12-04T00:00:00.000Z",
+      "aihot": "https://aihot.news/items/amx0v7szvvgfi0suq5rzpr34s",
+      "original": "https://mastra.ai/blog/marketing-agents-we-built-at-mastra"
     }
   ],
   "weekly": []
