@@ -51,7 +51,19 @@ if (!template.includes("__DATA_JSON__")) {
   process.exit(1);
 }
 
-const out = template.replace("__DATA_JSON__", json);
+// 用函数式替换，避免 json 中的 $& 等被当成替换模式
+let out = template.replace("__DATA_JSON__", () => json);
+
+// 模板 head 里的日期与条数是硬编码占位，按当天数据补齐
+const [y, m, d] = data.report.date.split("-").map(Number);
+const cnDate = y + "年" + m + "月" + d + "日";
+const n = data.items.length;
+out = out
+  .replace(/(<title>[^<]*·\s*)[^<]*(<\/title>)/, "$1" + data.report.date + "$2")
+  .replace(/(content="AI 日报晨报 · )[^"]*(")/, "$1" + cnDate + "$2")
+  .replace(/(content="AI 日报晨报：)\d+ 条精选/, "$1" + n + " 条精选")
+  .replace(/(content=")\d+ 条精选( · 模型)/, "$1" + n + " 条精选$2");
+
 fs.writeFileSync(path.join(root, "index.html"), out, "utf8");
 
 /* ---------------- 汇总 ---------------- */
