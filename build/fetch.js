@@ -14,8 +14,8 @@
 const fs = require("fs");
 const path = require("path");
 
-const BASE = "https://aihot.virxact.com/api/v1";
-const UA = "aihot-skill/1.2.1 (+https://aihot.virxact.com/aihot-skill/)";
+const BASE = "https://aihot.news/api/v1";
+const UA = "aihot-api/2.0.0";
 const OUT = path.join(__dirname, "candidates.json");
 
 const SECTIONS = [
@@ -27,7 +27,7 @@ const SECTIONS = [
 ];
 
 async function get(url) {
-  const res = await fetch(url, { headers: { "User-Agent": UA, Accept: "application/json" } });
+  const res = await fetch(url, { headers: { "User-Agent": UA, Accept: "application/json", "Accept-Encoding": "gzip" } });
   if (!res.ok) return { __status: res.status };
   return res.json();
 }
