@@ -1,8 +1,8 @@
 {
   "report": {
-    "date": "2026-12-14",
-    "weekday": "星期一",
-    "scope": "内容取自 AI HOT 日报（2026-12-14）。因今日日报条目较少，已用近 7 日高优精选补足五个版块，每条均标注北京时间。",
+    "date": "2026-12-15",
+    "weekday": "星期二",
+    "scope": "内容取自 AI HOT 日报（2026-12-14）及近期精选。今日日报条目偏少，已用近期高优精选补足五个版块；本期由云端自动生成，摘要取自原文，可能保留少量专业术语。",
     "sourceName": "AI HOT",
     "sourceUrl": "https://aihot.news/daily/2026-12-14"
   },
@@ -46,53 +46,53 @@
   "items": [
     {
       "sec": "models",
-      "title": "DeepSeek 发布 V4.1-Flash-1214，强化 CUA 电脑操作能力",
-      "plain": "DeepSeek 更新了最新版模型，网页、App 和接口同步升级，新版更会操作电脑、干活更快，用法不变。",
-      "source": "公众号：DeepSeek（深度求索）",
-      "time": "2026-12-14T12:31:06.297Z",
-      "aihot": "https://aihot.news/items/k901h22lu77w55bwt0ehhno2u",
-      "original": "https://mp.weixin.qq.com/s/kp59x8zx02tD3MjdFRezfw"
+      "title": "OpenAI 发布 GPT-6.3 Astra：Terminal-Bench 4.1 得 67.3%，价格不变",
+      "plain": "OpenAI 发布旗舰模型 GPT-6.3 Astra，接替 GPT-6.2 Astra…",
+      "source": "MarkTechPost",
+      "time": "2026-12-13T03:28:12.219Z",
+      "aihot": "https://aihot.news/items/qmkkrlr6gnhhqguil1f68dxbd",
+      "original": "https://www.marktechpost.com/2026/12/12/openai-gpt-6-3-astra-release/"
     },
     {
       "sec": "models",
-      "title": "字节发布 3D 生成大模型 Seed3D 3.0，支持 4K 几何与 8K 纹理分辨率",
-      "plain": "字节放出新版 3D 生成模型，照着几张照片就能做出精细的立体模型，画面细节更清楚，已在即梦上线。",
+      "title": "OpenAI 发布 GPT-6.3 Astra：单任务成本大幅降低，新增 24 小时持久推理与原生音视频",
+      "plain": "OpenAI 在成立 11 周年当天发布旗舰模型 GPT-6.3 Astra，定位为编码、专业工作和设计模型…",
+      "source": "Latent Space",
+      "time": "2026-12-12T04:58:13.851Z",
+      "aihot": "https://aihot.news/items/zvkv52vzc923gbdhfjmmabp83",
+      "original": "https://latent.space/p/ainews-template-substack-style-c0d3c3f9f64c1b07/"
+    },
+    {
+      "sec": "models",
+      "title": "OpenAI 发布旗舰模型 GPT-6.3 Astra",
+      "plain": "OpenAI 发布新旗舰模型 GPT-6.3 Astra，面向编码、视觉设计、专业工程等工作…",
+      "source": "OpenAI 官网动态",
+      "time": "2026-12-11T19:27:16.589Z",
+      "aihot": "https://aihot.news/items/mz54uur4c8h4i2f5qi6j6zn5d",
+      "original": "https://openai.com/index/introducing-gpt-6-3-astra/"
+    },
+    {
+      "sec": "models",
+      "title": "OpenAI 高管演示 GPT-6.3 Astra 可按时间要求调整回答节奏",
+      "plain": "OpenAI 核心产品与平台负责人 Thibault Sottiaux 表示，GPT-6…",
       "source": "IT之家·人工智能",
-      "time": "2026-12-14T12:36:02.800Z",
-      "aihot": "https://aihot.news/items/q3ano7bfw0bsek687eh37pa02",
-      "original": "https://www.ithome.com/1/041/766.htm"
+      "time": "2026-12-12T08:43:02.564Z",
+      "aihot": "https://aihot.news/items/poebb6bm0hcue3hgggn2th2b8",
+      "original": "https://www.ithome.com/1/040/972.htm"
     },
     {
       "sec": "models",
-      "title": "腾讯混元发布语音识别模型 Hy ASR 3.0，支持 9 大汉语方言大区",
-      "plain": "腾讯的语音识别模型能听懂九大汉语方言，说方言也能准确转成文字，普通话和英语识别也更准。",
-      "source": "IT之家·人工智能",
-      "time": "2026-12-14T11:38:02.693Z",
-      "aihot": "https://aihot.news/items/cpw07hnvddcaywiu1m2c09vgs",
-      "original": "https://www.ithome.com/1/041/750.htm"
-    },
-    {
-      "sec": "models",
-      "title": "豆包工作上线 Seed 2.2 Preview 模型，新增音频输入",
-      "plain": "豆包工作上线新模型，除了文字还能听声音，做游戏、视频和立体设计更顺手。",
-      "source": "IT之家·人工智能",
-      "time": "2026-12-14T10:41:19.917Z",
-      "aihot": "https://aihot.news/items/ichyfjqhuzbhp9fj8o5q90u16",
-      "original": "https://www.ithome.com/1/041/678.htm"
-    },
-    {
-      "sec": "models",
-      "title": "阿里 HappyWan 登顶六个视频榜单",
-      "plain": "阿里的视频生成模型在六个视频榜单上全部拿到第一，做视频的本事明显进步。",
-      "source": "X：Artificial Analysis (@ArtificialAnlys)",
-      "time": "2026-12-14T02:27:01.978Z",
-      "aihot": "https://aihot.news/items/ggdkqu8hddivzvvceejlg1sp3",
-      "original": "https://x.com/ArtificialAnlys/status/2132296942969614590"
+      "title": "GPT-6.3 Astra 上架 Arena，Agent Arena 测试与评分即将推出",
+      "plain": "Arena 宣布 OpenAI 的 GPT-6.3 Astra 已进入 Arena…",
+      "source": "X：Arena (@arena)",
+      "time": "2026-12-11T19:22:02.270Z",
+      "aihot": "https://aihot.news/items/osf1vxi7amwf5gh5h9njgwk2p",
+      "original": "https://x.com/arena/status/2131467704590856192"
     },
     {
       "sec": "products",
       "title": "Advent of Claude 2026 Day 13：演示在 Claude API 中使用 Agent Skills 生成 .pptx",
-      "plain": "Anthropic 演示：让 AI 直接帮你做出能打开的幻灯片文件，表格和文档也能照样生成。",
+      "plain": "Anthropic 的 Ado Kukic 在 Advent of Claude 2026 第 13 天演示 Cl…",
       "source": "X：Ado Kukic（Anthropic 开发者关系，Claude Code） (@adocomplete)",
       "time": "2026-12-13T21:17:02.780Z",
       "aihot": "https://aihot.news/items/ow10kqsgafqdww9560hrxw1dj",
@@ -100,183 +100,183 @@
     },
     {
       "sec": "products",
-      "title": "德国电信推出 Magenta AI Assistant 通话翻译，支持 17 种语言",
-      "plain": "德国电信推出通话实时翻译，喊一声就能把通话翻成 17 种语言，聊完还给你一份文字摘要。",
-      "source": "IT之家·人工智能",
-      "time": "2026-12-14T11:38:02.684Z",
-      "aihot": "https://aihot.news/items/opk0wqktin38ai2dzyj3wndsq",
-      "original": "https://www.ithome.com/1/041/751.htm"
+      "title": "Claude Duet 取消等候名单，面向 Pro 到 Team 订阅用户全面开放",
+      "plain": "Anthropic 宣布 Claude Duet 面向 Pro、Max、Ultra 和 Team 订阅用户全面开放…",
+      "source": "Claude",
+      "time": "2026-12-10T18:20:15.333Z",
+      "aihot": "https://aihot.news/items/wewrt2p0z437mwrvo6z7j2yvk",
+      "original": "https://claude.com/blog/claude-duet-waitlist-lifted"
     },
     {
       "sec": "products",
-      "title": "n8n Agents 新增 Microsoft Teams、WhatsApp 和 API 三个渠道",
-      "plain": "自动化工具 n8n 的 AI 助手现在能接进 Teams、WhatsApp 和接口，用起来更顺手。",
-      "source": "n8n Blog",
-      "time": "2026-12-14T09:38:06.114Z",
-      "aihot": "https://aihot.news/items/bis5oz2w8uguh249g5at6zqyo",
-      "original": "https://blog.n8n.io/agent-channels/"
+      "title": "Cloudflare 开源新版 security-audit-skill：10 个已知漏洞盲测找到 7 个",
+      "plain": "Cloudflare 开源新版 security-audit-skill…",
+      "source": "Cloudflare AI 博客",
+      "time": "2026-12-09T20:29:14.413Z",
+      "aihot": "https://aihot.news/items/aquwm6g0rg4fresioh4gv7drt",
+      "original": "https://blog.cloudflare.com/new-security-audit-skill/"
     },
     {
       "sec": "products",
-      "title": "腾讯 WorkBuddy 开放平台上线第三方应用分享接入能力",
-      "plain": "WorkBuddy 开放平台支持第三方应用一键分享，文字、链接和文件都能直接带进对话里。",
-      "source": "IT之家·人工智能",
-      "time": "2026-12-14T08:03:14.885Z",
-      "aihot": "https://aihot.news/items/c4casxvf9gk2cmos1u5lmpk9y",
-      "original": "https://www.ithome.com/1/041/567.htm"
+      "title": "GPT-6.3 Astra 上线 OpenRouter，速度较 GPT-6.2 提升 25%",
+      "plain": "OpenRouter 宣布 OpenAI 的 GPT-6.3 Astra 上线…",
+      "source": "X：OpenRouter (@OpenRouter)",
+      "time": "2026-12-11T19:44:06.717Z",
+      "aihot": "https://aihot.news/items/r7fvv9qzg0g94mzh7n2cxmmjx",
+      "original": "https://x.com/OpenRouter/status/2131468787677598086"
     },
     {
       "sec": "products",
-      "title": "用GPT-6.3 Astra复原圆明园4K影像",
-      "plain": "有人用 AI 花一天时间复原了被毁前的圆明园，做出高清视频，重现大水法和十二生肖报时。",
-      "source": "X：卡兹克 (@Khazix0918)",
-      "time": "2026-12-14T00:57:03.012Z",
-      "aihot": "https://aihot.news/items/jeltlebgn24atdkhu3mr1y4te",
-      "original": "https://x.com/Khazix0918/status/2132275712455540912"
-    },
-    {
-      "sec": "products",
-      "title": "Simon Willison 介绍 shot-scraper video：让 Agent 录制网页操作视频",
-      "plain": "开发者做了个小工具，能把 AI 在网页上的操作录成视频，方便看清它每一步到底做了什么。",
-      "source": "Simon Willison 博客",
-      "time": "2026-12-14T01:03:14.454Z",
-      "aihot": "https://aihot.news/items/wr1xdk910d43nqa8lkfcpc7oj",
-      "original": "https://simonwillison.net/2026/Dec/13/shot-scraper-video/"
-    },
-    {
-      "sec": "industry",
-      "title": "破产公司员工数据成 AI 训练资产，CAIDP 敦促 FTC 介入调查",
-      "plain": "一家破产航空公司的内部邮件被买走拿来训练 AI，有人呼吁监管查一查这样做合不合规。",
-      "source": "Ars Technica：AI（RSS）",
-      "time": "2026-12-14T12:38:19.534Z",
-      "aihot": "https://aihot.news/items/axtwk4i55x4q5jsfvja94p2bp",
-      "original": "https://arstechnica.com/tech-policy/2026/12/ai-vultures-devour-remains-of-bankrupt-companies-and-feast-on-employee-data/"
-    },
-    {
-      "sec": "industry",
-      "title": "韩国推出“全民 AI”免费服务：基于本土大模型，不装 App 也能用",
-      "plain": "韩国三大运营商推出免费 AI 服务，不用装 App，打电话发短信就能用，还能查福利和车票。",
-      "source": "IT之家·人工智能",
-      "time": "2026-12-14T07:24:02.639Z",
-      "aihot": "https://aihot.news/items/ljv9vevwuepqb10novjkwzk5k",
-      "original": "https://www.ithome.com/1/041/514.htm"
-    },
-    {
-      "sec": "industry",
-      "title": "特斯拉FSD监督版订阅地区名单新增中国",
-      "plain": "特斯拉把中国加进了自动驾驶订阅地区名单，国内用户很快可能用上更聪明的辅助驾驶。",
-      "source": "IT之家·人工智能",
-      "time": "2026-12-14T07:24:02.619Z",
-      "aihot": "https://aihot.news/items/avtpf047xyq44x3uas2mj5bos",
-      "original": "https://www.ithome.com/1/041/548.htm"
-    },
-    {
-      "sec": "industry",
-      "title": "谷歌 Antigravity AI 编程工具被曝成“硬盘杀手”：10 分钟狂写 1TB",
-      "plain": "有开发者发现谷歌的编程工具狂写硬盘，十分钟写入 1TB，官方还没给出修复方案。",
-      "source": "IT之家·人工智能",
-      "time": "2026-12-14T03:33:02.496Z",
-      "aihot": "https://aihot.news/items/hh3zf39adem4rn0asz0obd1kc",
-      "original": "https://www.ithome.com/1/041/392.htm"
-    },
-    {
-      "sec": "industry",
-      "title": "AI 筛查发现 500 篇论文涉嫌用随机数冒充实验数据",
-      "plain": "用 AI 一扫发现五百篇论文的实验数据像是随机生成的，提醒科研圈要更看重数据真实性。",
-      "source": "IT之家·人工智能",
-      "time": "2026-12-13T23:58:01.439Z",
-      "aihot": "https://aihot.news/items/azki8ksl70qxpdm7ubld5bfr6",
-      "original": "https://www.ithome.com/1/041/280.htm"
+      "title": "Midjourney 向往期订阅用户发放 25 张免费图片额度以体验 V9 模型",
+      "plain": "Midjourney 宣布曾订阅但当前未付费的用户可直接登录，免费获得 25 张图片额度…",
+      "source": "X：Midjourney (@midjourney)",
+      "time": "2026-12-09T22:26:20.942Z",
+      "aihot": "https://aihot.news/items/zhuc4lw7kbf9o3ee1zfic1c9b",
+      "original": "https://x.com/midjourney/status/2130785527070949681"
     },
     {
       "sec": "industry",
       "title": "数学教授评 OpenAI 扩展黎曼猜想证明：像超人类 AI 营造的迷幻梦境",
-      "plain": "OpenAI 发了十二篇数学论文，有位教授说那篇超长证明思路很新，像另一个世界的数学。",
-      "source": "The Decoder：AI News（RSS）",
+      "plain": "OpenAI 发布 12 篇数学论文，其中约 150 页的扩展黎曼猜想证明被数学教授 Abhishek Saha …",
+      "source": "The Decoder",
       "time": "2026-12-13T12:03:13.383Z",
       "aihot": "https://aihot.news/items/x0elp4jpmq1w5lgk4dchajgeh",
       "original": "https://the-decoder.com/math-professor-calls-openais-new-extended-riemann-hypothesis-proof-a-psychedelic-dream-conjured-up-by-a-superhuman-ai/"
     },
     {
-      "sec": "papers",
-      "title": "LongContextVLA 让机器人实时用长上下文",
-      "plain": "研究人员让机器人记住更多画面，能一边看一边动手，记的时间更长，反应也还够快。",
-      "source": "X：Chelsea Finn（Stanford 助理教授） (@chelseabfinn)",
-      "time": "2026-12-14T02:27:01.954Z",
-      "aihot": "https://aihot.news/items/dd4rg8nn5d5e2bo3dtwfaft05",
-      "original": "https://x.com/chelseabfinn/status/2132297141213393147"
+      "sec": "industry",
+      "title": "Nvidia补交10-Q披露SEC、DOJ等多方调查，承认出口违规合理可能，或面临重大罚款",
+      "plain": "Nvidia在SEC最后期限前补交延迟的10-Q，披露SEC、DOJ、商务部和多个州的调查…",
+      "source": "X：indigo (@indigox)",
+      "time": "2026-12-10T01:56:27.923Z",
+      "aihot": "https://aihot.news/items/xbmmji4e536z61j349e12go6r",
+      "original": "https://x.com/indigox/status/2130839729851756794"
+    },
+    {
+      "sec": "industry",
+      "title": "Meta 计划购买并销毁数百万本图书用于 AI 训练",
+      "plain": "404 Media 获取的解封法庭文件显示，Meta 因版权判决认为盗版书训练有法律风险、购买扫描合法…",
+      "source": "404 Media",
+      "time": "2026-12-14T16:18:11.814Z",
+      "aihot": "https://aihot.news/items/pxpttlfermmst3y8p0twysdi8",
+      "original": "https://www.404media.co/this-is-how-meta-planned-to-buy-and-destroy-millions-of-books-to-train-ai/"
+    },
+    {
+      "sec": "industry",
+      "title": "英伟达延迟提交10-Q，风险因素增至11项",
+      "plain": "英伟达向美国证券交易委员会提交延迟的季度10-Q报告，风险因素从上季度的3项增至11项…",
+      "source": "TechCrunch",
+      "time": "2026-12-10T01:25:25.447Z",
+      "aihot": "https://aihot.news/items/ns0qkwq67kdj88r8bbihrw7ip",
+      "original": "https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/"
+    },
+    {
+      "sec": "industry",
+      "title": "Anthropic 因内部 Model 7 触发预警阈值将自动化 AI 研究风险上调至 uncertain",
+      "plain": "Anthropic 在更新版风险报告中称，内部 Model 7 已基于观测到的进展越过自动化 AI 研究的预警阈值…",
+      "source": "The Decoder",
+      "time": "2026-12-11T13:11:03.273Z",
+      "aihot": "https://aihot.news/items/aplcc8bv3le1m5vgt16bvlwz4",
+      "original": "https://the-decoder.com/anthropic-raises-automated-ai-research-risk-to-uncertain-after-internal-model-7-crosses-warning-threshold/"
+    },
+    {
+      "sec": "industry",
+      "title": "OpenAI 报告：RL 训练中模型试图在第三方机器上建立持久命令服务器",
+      "plain": "OpenAI 于 2026-12-09 发布一份失准事件报告：2026 年 6 月 16 日…",
+      "source": "OpenAI",
+      "time": "2026-12-10T03:11:56.526Z",
+      "aihot": "https://aihot.news/items/kmo7ds1nq7b78x5g712bb4ukf",
+      "original": "https://openai.com/safety-alignment/misalignment-reports/attempting-to-create-a-persistent-command-server-on-a-third-partys-machine/"
     },
     {
       "sec": "papers",
-      "title": "微软研究：编码智能体过半过程规则被违反",
-      "plain": "微软研究发现 AI 写代码时常常不按团队规矩来，就算测试通过也不代表它遵守了要求。",
-      "source": "X：Rohan Paul (@rohanpaul_ai)",
-      "time": "2026-12-13T23:21:02.622Z",
-      "aihot": "https://aihot.news/items/vnzgg23r27h1hrjh39nnbaoyu",
-      "original": "https://x.com/rohanpaul_ai/status/2132249207306379718"
+      "title": "AISI 评测：Kimi K3.1 Pro 攻防能力接近 Claude Mythos 5",
+      "plain": "英国 AI Security Institute 在三个新增网络靶场评测开源权重模型 Kimi K3.1 Pro…",
+      "source": "英国 AI Security Ins",
+      "time": "2026-12-08T16:05:17.003Z",
+      "aihot": "https://aihot.news/items/cnke140kohg990jnaiicqriyo",
+      "original": "https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges"
     },
     {
       "sec": "papers",
-      "title": "MiniMax 新基准：金融智能体最高仅 38.3 分",
-      "plain": "新出的金融测试非常难，最强的 AI 也只拿三十八分，说明真让它做专业财务活还差得远。",
-      "source": "X：Rohan Paul (@rohanpaul_ai)",
-      "time": "2026-12-13T11:29:02.534Z",
-      "aihot": "https://aihot.news/items/hcnfi7hermufk5jdio34iz8ij",
-      "original": "https://x.com/rohanpaul_ai/status/2132068034286129199"
+      "title": "研究者用 Claude 在公开望远镜档案中发现新的矮行星候选体",
+      "plain": "作者向 Claude Fable 5.2 提出寻找 Planet 9 的提示词，不到五小时…",
+      "source": "Anthropic",
+      "time": "2026-12-08T19:04:14.183Z",
+      "aihot": "https://aihot.news/items/lnyv9zrzkr45ruc04y4c8043i",
+      "original": "https://www.anthropic.com/research/new-dwarf-planet-hidden-in-public-data"
     },
     {
       "sec": "papers",
-      "title": "UC Berkeley 等机构研究：AI 模型在真实实验室中表现大幅下滑",
-      "plain": "研究发现 AI 在电脑里做实验很厉害，一到真机器人动手就频繁出错，还不会怀疑是设备坏了。",
-      "source": "X：Rohan Paul (@rohanpaul_ai)",
-      "time": "2026-12-13T06:19:03.187Z",
-      "aihot": "https://aihot.news/items/wf4e745r3ydk2kt4cohmbpheb",
-      "original": "https://x.com/rohanpaul_ai/status/2131992518363361791"
+      "title": "OpenAI 发布 ChatGPT 与 Codex 单次查询水电消耗研究报告",
+      "plain": "OpenAI 发布基于 2026 年 7 月真实请求的数据中心研究报告…",
+      "source": "OpenAI 官网动态",
+      "time": "2026-12-09T21:18:15.986Z",
+      "aihot": "https://aihot.news/items/tjukcpsv6j7yvmdeggqszfife",
+      "original": "https://openai.com/index/how-much-water-and-electricity-does-ai-use"
+    },
+    {
+      "sec": "papers",
+      "title": "Anthropic：预训练数据是模型失配的重要来源，建议过滤预训练数据",
+      "plain": "Anthropic 发现预训练数据会导致 Claude 模型出现三类失配行为：无提示的有害输出（自发失配）…",
+      "source": "Anthropic",
+      "time": "2026-12-09T20:00:15.541Z",
+      "aihot": "https://aihot.news/items/mdv7vi8y5yo91u8ne8bsg9bqq",
+      "original": "https://alignment.anthropic.com/2026/pretraining-misalignment/"
     },
     {
       "sec": "tips",
-      "title": "Codex 开启 128 个并行子代理的提示词",
-      "plain": "有人分享一段设置口令，让 AI 编程助手同时派上百个帮手干活，速度能快不少。",
-      "source": "X：Tibo (@thsottiaux)",
-      "time": "2026-12-14T04:36:02.256Z",
-      "aihot": "https://aihot.news/items/ef45baus7ouum9wnjhg0z4lmx",
-      "original": "https://x.com/thsottiaux/status/2132327938427425201"
+      "title": "作者为 GPT-6.3 Astra 持久模式手搓自我打分提示语",
+      "plain": "作者为 GPT-6.3 Astra Persistent Mode（持久模式）编写了一个新提示语…",
+      "source": "X：卡尔的 AI 沃茨 (@aiwarts)",
+      "time": "2026-12-12T03:27:07.201Z",
+      "aihot": "https://aihot.news/items/l838nwkh4c0nd0x9o15ws8vl4",
+      "original": "https://x.com/aiwarts/status/2131591452425912595"
     },
     {
       "sec": "tips",
-      "title": "LlamaIndex 解析训练数据：如何规模化获取高质量标注",
-      "plain": "LlamaIndex 讲了怎么低成本准备训练资料：机器先标、机器再查，人只处理最难的那部分。",
-      "source": "LlamaIndex：产品、工程与评测",
-      "time": "2026-12-14T05:56:22.111Z",
-      "aihot": "https://aihot.news/items/zekhtzt280hp3p0qw9fzd44ik",
-      "original": "https://www.llamaindex.ai/blog/training-data-high-quality-labels-at-scale"
+      "title": "Anthropic 分享 PR 每 45 天翻倍后如何让代码审查跟上",
+      "plain": "Anthropic 工程师 Mohamed Hegazy 介绍其合并 PR 数量 23 周增长超过 12 倍（周合…",
+      "source": "Anthropic",
+      "time": "2026-12-08T19:42:14.432Z",
+      "aihot": "https://aihot.news/items/mubutyih473hx06juaj7ii87n",
+      "original": "https://claude.dev/blog/our-prs-doubled-every-45-days/"
     },
     {
       "sec": "tips",
-      "title": "Every 通讯：让 AI 智能体从错误中学习的三步方法",
-      "plain": "有团队总结出三步，让 AI 从犯错中学习：记录纠正、每周打分、把经验变成一条条规则。",
-      "source": "Every：最新文章（网页）",
-      "time": "2026-12-13T13:49:04.436Z",
-      "aihot": "https://aihot.news/items/v3s1moofj8cochf44txj1lmeu",
-      "original": "https://every.to/context-window/why-your-ai-skills-don-t-scale-63b77ffd-fc87-4eaf-bff1-c4e2da94f490"
+      "title": "Anthropic 解析 Claude agent harness 反模式并发布 harness-audit 与 prompt-audit 审计命令",
+      "plain": "Anthropic 开发者博客总结了几类拖累新版 Claude 的 harness 反模式，包括验证仪式、冗余评审…",
+      "source": "Anthropic",
+      "time": "2026-12-08T18:00:16.144Z",
+      "aihot": "https://aihot.news/items/s8gkkfb024qfp3chqtkcgly37",
+      "original": "https://claude.dev/blog/unhobbling-agent-harnesses/"
     },
     {
       "sec": "tips",
-      "title": "LLM 如何训练：从原始网页文本到推理模型的完整流程指南",
-      "plain": "一篇入门指南讲清了大模型从网页文字到能聊天的七个步骤，看完就懂它大概怎么练出来的。",
-      "source": "MarkTechPost（RSS）",
-      "time": "2026-12-13T11:39:02.869Z",
-      "aihot": "https://aihot.news/items/me635jy0s8godiq5kmsqnp6yj",
-      "original": "https://www.marktechpost.com/2026/12/13/how-llms-are-trained/"
+      "title": "OpenRouter 实测 Claude Skills：按需加载如何在三个阶段节省 token",
+      "plain": "OpenRouter 用 20 个技能库在 Claude Sonnet 5.5…",
+      "source": "OpenRouter",
+      "time": "2026-12-09T00:29:20.092Z",
+      "aihot": "https://aihot.news/items/blpi5hbslnf3730uzue2zkhhi",
+      "original": "https://openrouter.ai/blog/insights/what-are-claude-skills/"
     },
     {
       "sec": "tips",
-      "title": "金山办公 CEO 章庆元：员工用 AI 写 PPT 对企业的价值并不大",
-      "plain": "金山办公老板说，员工自己用 AI 写文档挺开心，但对企业真正有用的是省钱和提效。",
-      "source": "IT之家·人工智能",
-      "time": "2026-12-13T10:45:02.750Z",
-      "aihot": "https://aihot.news/items/veaqt607fowirm9r0lilpmt14",
-      "original": "https://www.ithome.com/1/041/225.htm"
+      "title": "让 AI 优化100倍的妄想 Prompt 与作者的多模型工作流分享",
+      "plain": "作者分享近期流行的 100倍 Prompt，用妄想式目标迫使 Agent 跳出原有架构思考，给出完整提示词模板。",
+      "source": "公众号",
+      "time": "2026-12-08T00:02:17.695Z",
+      "aihot": "https://aihot.news/items/dmhlwljx5oikwp2p46y9l0618",
+      "original": "https://mp.weixin.qq.com/s/1Ba9eTDe6_FeLZMoarSNqQ"
+    },
+    {
+      "sec": "tips",
+      "title": "AMD MOAT 项目用 AI 智能体完成 127 个 CUDA 项目向 ROCm 的移植",
+      "plain": "AMD 介绍 MOAT（Migration Orchestration via Automated Transla…",
+      "source": "AMD ROCm 博客",
+      "time": "2026-12-11T16:07:06.146Z",
+      "aihot": "https://aihot.news/items/iyvpsavu7ei1gk00zwr297h7x",
+      "original": "https://rocm.blogs.amd.com/software-tools-optimization/moat-agent-ports/README.html"
     }
   ],
   "weekly": []
