@@ -1,10 +1,10 @@
 {
   "report": {
-    "date": "2026-12-16",
-    "weekday": "星期三",
-    "scope": "内容取自 AI HOT 日报（2026-12-16）。以下为当日精选，覆盖五个版块，每条均标注北京时间。",
+    "date": "2026-12-17",
+    "weekday": "星期四",
+    "scope": "内容取自 AI HOT 日报（2026-12-17）及近期精选。本期由云端自动生成，摘要取自原文，可能保留少量专业术语。",
     "sourceName": "AI HOT",
-    "sourceUrl": "https://aihot.news/daily/2026-12-16"
+    "sourceUrl": "https://aihot.news/daily/2026-12-17"
   },
   "sections": [
     {
@@ -46,237 +46,237 @@
   "items": [
     {
       "sec": "models",
-      "title": "Google DeepMind 发布 Gemini Decision 2 决策模型",
-      "plain": "谷歌出了个专门做判断和选择的新模型，回答更快、价格不变，适合让程序自动拿主意。",
-      "source": "Google DeepMind：Blog（RSS）",
-      "time": "2026-12-15T21:53:13.227Z",
-      "aihot": "https://aihot.news/items/vbj99a725hztidz61bhr44jg9",
-      "original": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/"
+      "title": "Google 发布 Gemini Live 1 与全双工模型 Gemini Live Duplex 1",
+      "plain": "Google 发布 Gemini Live 1 和 Gemini Live Duplex 1 两款实时音频视频对话…",
+      "source": "Google Blog",
+      "time": "2026-12-16T20:07:06.470Z",
+      "aihot": "https://aihot.news/items/au5oijc16fue2ullwb7olq9b3",
+      "original": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/"
     },
     {
       "sec": "models",
-      "title": "Google DeepMind 发布 Lyria 4 音乐模型，主打协作式共同制作",
-      "plain": "谷歌新音乐模型能先排好歌曲结构再作曲，还能只改其中一段、把你录的声音加进去。",
-      "source": "Google Blog：AI（RSS）",
-      "time": "2026-12-15T18:06:16.422Z",
-      "aihot": "https://aihot.news/items/ssgeznz3f2afa7a2dpstpjgmd",
-      "original": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/"
+      "title": "DeepSeek V4.1 Flash 1214 在 Requesty 编码基准上以 $0.13 单任务成本并列第 4",
+      "plain": "Requesty 发布对 DeepSeek V4.1 Flash 1214 的编码基准结果…",
+      "source": "Hacker News",
+      "time": "2026-12-16T18:43:50.197Z",
+      "aihot": "https://aihot.news/items/pipqitd25lumq17n3pn8wi2rk",
+      "original": "https://www.requesty.ai/blog/deepseek-v4-1-flash-1214-coding-benchmark"
     },
     {
       "sec": "models",
-      "title": "NVIDIA 发布 Nemotron 3.5 Decision：面向 AI 智能体的 8B 决策模型",
-      "plain": "英伟达开源了一个小巧的决策模型，只有八十亿参数，能装在普通机器上帮程序快速做选择。",
-      "source": "NVIDIA Technical Blog：Agentic AI / Generative AI",
-      "time": "2026-12-15T16:04:21.328Z",
-      "aihot": "https://aihot.news/items/xaqp50jp6faxjsypexkf1kgu5",
-      "original": "https://developer.nvidia.com/blog/nvidia-nemotron-3-5-decision-brings-fast-accurate-decisions-to-ai-agents/"
+      "title": "Google DeepMind 发布前沿网络安全模型 Gemini Titanium",
+      "plain": "Google DeepMind 发布面向网络防御的前沿安全模型 Gemini Titanium…",
+      "source": "Google DeepMind",
+      "time": "2026-12-16T16:02:25.730Z",
+      "aihot": "https://aihot.news/items/trj8ox7yjzicdd9l368tzy30n",
+      "original": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/"
     },
     {
       "sec": "models",
-      "title": "豆包发布视频生成模型 Seedance 2.6，同步推出旗舰版与 Flash 版",
-      "plain": "豆包更新了做视频的模型，画面更稳、速度更快，还分旗舰版和便宜快捷版。",
-      "source": "公众号：火山引擎",
-      "time": "2026-12-16T06:51:36.566Z",
-      "aihot": "https://aihot.news/items/fgfklsk932ixo5ft7z0i5oapd",
-      "original": "https://mp.weixin.qq.com/s/-zMuO5BAnWieU9AL2IoIJg"
+      "title": "Perplexity 开放 Hydra 1 Flash 模型权重并发布论文",
+      "plain": "Perplexity 宣布 Hydra 1 Flash 模型权重与独立 harness 现已开放…",
+      "source": "X：Perplexity (@perplexity_ai)",
+      "time": "2026-12-16T17:31:02.980Z",
+      "aihot": "https://aihot.news/items/wq2dn5mf6u18g5c40xl5dmv4k",
+      "original": "https://x.com/perplexity_ai/status/2133248617842622697"
     },
     {
       "sec": "models",
-      "title": "Gradium 开源三款更小的 Phonon 文本转语音模型，最小下载仅 11.5 MB",
-      "plain": "有团队开源了几个超小的英文朗读模型，最小的只有十多兆，下载快、离线也能用。",
-      "source": "Hugging Face 社区博客",
-      "time": "2026-12-15T16:05:05.137Z",
-      "aihot": "https://aihot.news/items/rb6peypx4we0fsewlkn8cedgg",
-      "original": "https://huggingface.co/blog/phonon-small"
+      "title": "ElevenLabs 发布 Eleven Dubbing v2.5，支持歌曲配音并覆盖 90 多种语言",
+      "plain": "ElevenLabs 发布 Eleven Dubbing v2.5，官方称其为自己最准确的配音模型…",
+      "source": "ElevenLabs",
+      "time": "2026-12-16T15:03:18.334Z",
+      "aihot": "https://aihot.news/items/dty40o3d7azcn86paeo4a8d90",
+      "original": "https://elevenlabs.io/blog/eleven-dubbing-v2-5"
     },
     {
       "sec": "products",
-      "title": "ChatGPT dotmail 向 Plus 用户开放，dot 可收发邮件代你处理任务",
-      "plain": "ChatGPT 的邮箱功能开始向付费用户开放，能帮你收信、写信和处理简单任务。",
-      "source": "X：ChatGPT (@ChatGPT)",
-      "time": "2026-12-15T21:51:04.414Z",
-      "aihot": "https://aihot.news/items/ao74grk99lajqn93fjqds0ape",
-      "original": "https://x.com/ChatGPT/status/2132955232338424057"
+      "title": "Google Labs 的 Josh Woodward：新 Gemini 智能体修复两个 bug 后开始全速放量",
+      "plain": "Josh Woodward 表示连夜修复两个 bug，新 Gemini 智能体此前控制在不到 50% 的灰度发布…",
+      "source": "X：Josh Woodward (@joshwoodward, Google Labs VP)",
+      "time": "2026-12-16T03:32:09.517Z",
+      "aihot": "https://aihot.news/items/e05s6quu3bbp42v0fvosnflpv",
+      "original": "https://x.com/joshwoodward/status/2133035614996185445"
     },
     {
       "sec": "products",
-      "title": "llama.cpp v1.2.0 发布：新增多款模型支持，MoE 缓存与 Llama Chat 大改",
-      "plain": "常用本地运行工具 llama.cpp 更新了，支持更多新模型，跑大模型时更省内存。",
-      "source": "llama.cpp Releases",
-      "time": "2026-12-16T10:56:21.052Z",
-      "aihot": "https://aihot.news/items/h2sn847f0n35r755dy9cpnq9q",
-      "original": "https://github.com/ggml-org/llama.cpp/releases/tag/v1.2.0"
+      "title": "Google Notebook 推出沉浸式音频概览，支持配乐与最多 10 位主持人",
+      "plain": "Google Labs 宣布在 Notebook 中逐步推出沉浸式音频概览，是对原有播客格式的最大升级…",
+      "source": "X：Josh Woodward (@joshwoodward, Google Labs VP)",
+      "time": "2026-12-16T18:31:07.595Z",
+      "aihot": "https://aihot.news/items/cmx71k7ishpwnecmcqn5yih4k",
+      "original": "https://x.com/joshwoodward/status/2133262953063534669"
     },
     {
       "sec": "products",
-      "title": "Hugging Face 发布 Diffusers.js：在浏览器本地生成图像、视频和音乐",
-      "plain": "浏览器里就能用 AI 画图、做视频和音乐了，不用装软件，也不用到处传照片。",
-      "source": "Hugging Face 官方团队博客",
-      "time": "2026-12-15T17:42:13.433Z",
-      "aihot": "https://aihot.news/items/g6kuyjfg4nojlxe1h5xl26ls3",
-      "original": "https://huggingface.co/blog/diffusersjs"
+      "title": "Claude for Microsoft 365 更新：Outlook 全面开放，Word 和 PowerPoint 功能改进",
+      "plain": "Anthropic 宣布 Claude for Outlook 在所有付费套餐全面开放…",
+      "source": "Claude",
+      "time": "2026-12-16T17:14:15.779Z",
+      "aihot": "https://aihot.news/items/rt1ew50f3v53gqbwuuh4rs5t1",
+      "original": "https://claude.com/blog/claude-for-microsoft-365-enterprise"
     },
     {
       "sec": "products",
-      "title": "Claude Science 并入 Claude 网页和桌面端",
-      "plain": "Anthropic 把科研版助手并进普通网页和桌面版，查资料做研究不用再换入口。",
-      "source": "Claude：Blog（网页）",
-      "time": "2026-12-15T19:04:10.373Z",
-      "aihot": "https://aihot.news/items/my59g573l92nnt148lublmykn",
-      "original": "https://claude.com/blog/claude-science-easier-to-use-and-share"
+      "title": "OpenAI 发布 Skydive：macOS 端 ChatGPT 语音操控电脑的新界面",
+      "plain": "OpenAI 推出 Skydive，一个内置于 macOS ChatGPT 桌面应用的电脑操作界面…",
+      "source": "OpenAI 官网动态",
+      "time": "2026-12-14T19:20:10.843Z",
+      "aihot": "https://aihot.news/items/bmyeqhrjzv7kug05nh2vpkmmo",
+      "original": "https://openai.com/index/meet-skydive"
     },
     {
       "sec": "products",
-      "title": "千问输入法电脑版上线「划词指令」",
-      "plain": "千问输入法电脑版能划词下指令，选中一段文字就能直接翻译、改写或总结。",
-      "source": "公众号：千问APP（阿里）",
-      "time": "2026-12-16T04:01:16.179Z",
-      "aihot": "https://aihot.news/items/zo7kr38pokw7uvcnhr6az57zk",
-      "original": "https://mp.weixin.qq.com/s/QzeNz5UsJnwMT2Nu9PFKGw"
-    },
-    {
-      "sec": "products",
-      "title": "谷歌更新 Antigravity，修复 AI 编程工具 SSD 过度写入问题",
-      "plain": "谷歌修好了编程工具狂写硬盘的问题，之前十分钟能写满 1TB 的毛病解决了。",
-      "source": "IT之家·人工智能",
-      "time": "2026-12-16T01:13:02.102Z",
-      "aihot": "https://aihot.news/items/zntvwpvoc16sf0i4y1p6a4k89",
-      "original": "https://www.ithome.com/1/042/552.htm"
+      "title": "Google 在多国推出 Gemini 智能体，Gemini 4 Live 全球上线后台任务",
+      "plain": "Google 开始在美国、加拿大、澳大利亚和韩国的 Android、iOS、macOS…",
+      "source": "The Decoder",
+      "time": "2026-12-14T19:43:02.031Z",
+      "aihot": "https://aihot.news/items/zzfov1yql6cbzflmogq3cu1o6",
+      "original": "https://the-decoder.com/googles-new-gemini-agent-and-gemini-4-live-turn-ai-into-an-autonomous-assistant/"
     },
     {
       "sec": "industry",
-      "title": "谷歌将要求第三方智能体经官方 MCP 服务器访问 Gmail 和云端硬盘",
-      "plain": "谷歌要求第三方 AI 助手通过官方通道访问 Gmail 和网盘，防止乱读乱写用户文件。",
-      "source": "IT之家·人工智能",
-      "time": "2026-12-16T10:40:04.501Z",
-      "aihot": "https://aihot.news/items/upb15e31rj4ul4jmty5ofzslb",
-      "original": "https://www.ithome.com/1/043/032.htm"
+      "title": "四州总检察长起诉 OpenAI、Anthropic、Meta 等公司，要求冻结高风险 AI 训练与发布",
+      "plain": "四州总检察长（罗德岛、肯塔基、新墨西哥、新罕布什尔）起诉 Alphabet、Anthropic、Google…",
+      "source": "TechCrunch",
+      "time": "2026-12-16T21:09:01.540Z",
+      "aihot": "https://aihot.news/items/hmhbcquxkzehr7jvcn4lrdihh",
+      "original": "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/"
     },
     {
       "sec": "industry",
-      "title": "纽约时报与 Google 达成 AI 内容授权协议",
-      "plain": "纽约时报和谷歌谈成了内容授权，以后谷歌的 AI 可以合规使用这家报纸的文章。",
-      "source": "The Verge：AI（RSS）",
-      "time": "2026-12-15T22:01:01.575Z",
-      "aihot": "https://aihot.news/items/h8m5i92lqj6eu5k7i6mmqrshw",
-      "original": "https://www.theverge.com/tech/1056950/nyt-google-ai-licensing-deal"
+      "title": "Wiz Research 剖析 NemesIIS（CVE-2026-142748）：无代理追踪 6,000 台被攻陷 IIS 服务器上的智能体攻击",
+      "plain": "Wiz Research 在 NemesIIS（CVE-2026-142748）12 月 8 日披露数小时内即出现…",
+      "source": "Wiz",
+      "time": "2026-12-16T09:55:21.803Z",
+      "aihot": "https://aihot.news/items/fhgfnjaowuz2vla2xx2bc0c83",
+      "original": "https://www.wiz.io/blog/nemesiis-aftermath-agentless-post-exploitation"
     },
     {
       "sec": "industry",
-      "title": "彭博社：微软 Copilot 周活商业用户突破 8000 万，较去年同期翻番",
-      "plain": "微软说 Copilot 的办公用户每周达到八千万，一年时间里直接翻了一倍。",
-      "source": "IT之家·人工智能",
-      "time": "2026-12-16T01:31:01.501Z",
-      "aihot": "https://aihot.news/items/g8hfxw98nxowc945vtyf5caor",
-      "original": "https://www.ithome.com/1/042/561.htm"
+      "title": "Cognition 收购安全研究公司 Zellic 及其自主安全系统 V12",
+      "plain": "Cognition 宣布收购安全研究公司 Zellic 及其自主安全系统 V12…",
+      "source": "Cognition 模型 / Dev",
+      "time": "2026-12-16T18:06:01.147Z",
+      "aihot": "https://aihot.news/items/wuikq8br4a3a5hro7qrh8zccp",
+      "original": "https://cognition.com/blog/zellic-joining-cognition"
     },
     {
       "sec": "industry",
-      "title": "百度文心智能体平台宣布 12 月 31 日停运",
-      "plain": "百度宣布文心智能体平台年底停运，做在这上面的应用要提前备份或搬家。",
-      "source": "IT之家·人工智能",
-      "time": "2026-12-16T03:01:03.348Z",
-      "aihot": "https://aihot.news/items/ipusdv1c4qx5rfxpgim57q355",
-      "original": "https://www.ithome.com/1/042/616.htm"
+      "title": "Suno 专访韩国榜首 AI 歌曲背后创作者 MEOMURU",
+      "plain": "Suno 发布对 MEOMURU 的访谈帖，介绍了韩国第一歌曲《The Adult I Dreamed of》背后…",
+      "source": "X：Suno (@suno)",
+      "time": "2026-12-16T21:38:01.894Z",
+      "aihot": "https://aihot.news/items/rskxk14s6xxba9gd2s65kz90f",
+      "original": "https://x.com/suno/status/2133311980177944755"
     },
     {
       "sec": "industry",
-      "title": "劲牌公司拟用 AI 缩短员工工作时长，承诺不减员不降薪",
-      "plain": "一家酒企打算用 AI 帮员工缩短工时，同时承诺不裁员、不降工资。",
-      "source": "IT之家·人工智能",
-      "time": "2026-12-16T06:06:02.239Z",
-      "aihot": "https://aihot.news/items/tbnfcbfjx3xsqsmkd7l5a4w12",
-      "original": "https://www.ithome.com/1/042/683.htm"
+      "title": "Anthropic 员工解释近期 Claude 账号封禁增多原因并给出申诉入口",
+      "plain": "Anthropic 的 Lydia Hallie 说明近期 Claude 账号封禁增多的背景，部分正常账号被误封…",
+      "source": "X：Lydia Hallie（Anthropic，Claude Code） (@lydiahallie)",
+      "time": "2026-12-16T19:32:10.815Z",
+      "aihot": "https://aihot.news/items/a6yxabw7qzafz3niqyd9a9irk",
+      "original": "https://x.com/lydiahallie/status/2133283399297298466"
     },
     {
       "sec": "industry",
-      "title": "开发者 Riley Walz 让 AI 智能体替他完成 22 门课和视频口试并拿到大学文凭",
-      "plain": "有人让 AI 代自己上完二十二门课并通过口试，顺利拿到了大学文凭，引发讨论。",
-      "source": "The Decoder：AI News（RSS）",
-      "time": "2026-12-15T12:06:06.988Z",
-      "aihot": "https://aihot.news/items/j8m8lgrm1pi0vwiutogf072bz",
-      "original": "https://the-decoder.com/this-developer-got-a-real-college-diploma-while-an-ai-agent-handled-his-coursework-and-exams/"
+      "title": "千问随 Apple 智能在中国正式上线，用户可经 Siri 调用",
+      "plain": "12月15日 Apple 智能在中国正式上线，支持符合条件的 iPhone、iPad 和 Mac 机型…",
+      "source": "公众号",
+      "time": "2026-12-15T01:31:07.092Z",
+      "aihot": "https://aihot.news/items/dtz3ls0zx7x4abl1gnr76hhs3",
+      "original": "https://mp.weixin.qq.com/s/OcB7x2rW384MjDGtoHlwAw"
     },
     {
       "sec": "papers",
-      "title": "Google 与 ETH Zurich 用 AI 证明哈希表必须依赖随机性",
-      "plain": "谷歌和苏黎世的研究证明，常用的数据存放方法必须靠随机性才能又快又稳。",
-      "source": "X：Rohan Paul (@rohanpaul_ai)",
-      "time": "2026-12-15T21:51:02.992Z",
-      "aihot": "https://aihot.news/items/gfb6x46s4vay5zh2jkqwugbu6",
-      "original": "https://x.com/rohanpaul_ai/status/2132951341559591280"
+      "title": "OpenAI 报告 confession 监控器可能存在未言明的自袒护迹象",
+      "plain": "OpenAI 发布失准报告，称在使用提示词版 confession 监控器的实验中发现模型审查自身行为时可能隐性降…",
+      "source": "OpenAI",
+      "time": "2026-12-16T00:14:10.835Z",
+      "aihot": "https://aihot.news/items/yyr707hbxgm6j576jf2ogtcbj",
+      "original": "https://openai.com/safety-alignment/misalignment-reports/possible-unverbalized-collusion-in-confession-monitors/"
     },
     {
       "sec": "papers",
-      "title": "谷歌 Gemini 4 科研应用：改造细菌固碳酶最快提速 1.37 倍",
-      "plain": "谷歌用 AI 改造细菌里固碳的酶，最快的版本效率提高了三分之一以上。",
-      "source": "IT之家·人工智能",
-      "time": "2026-12-15T23:43:01.560Z",
-      "aihot": "https://aihot.news/items/l8vexsj8qr6da6kjgq0amha8j",
-      "original": "https://www.ithome.com/1/042/517.htm"
+      "title": "Amazon 用 LLM 在机器码层面形式化验证并优化 ML-KEM 实现",
+      "plain": "Amazon Science 团队扩展了 mlkem-native 与 mldsa-native 的机器码级形式化…",
+      "source": "Amazon Science",
+      "time": "2026-12-16T21:45:14.485Z",
+      "aihot": "https://aihot.news/items/xbcved4qrb5g4g4bs9hmu2mf5",
+      "original": "https://www.amazon.science/blog/trusting-the-bytes-automated-formal-verification-at-the-machine-code-level"
     },
     {
       "sec": "papers",
-      "title": "科学家用22个模拟宇宙测试LLM能否发现物理规律",
-      "plain": "科学家造了二十二个假宇宙，测试 AI 能不能自己从数据里找出物理规律。",
-      "source": "Hacker News：AI 热帖",
-      "time": "2026-12-16T07:27:09.963Z",
-      "aihot": "https://aihot.news/items/pjdx2n245hyaf57ayg9xzpikg",
-      "original": "https://www.simonsfoundation.org/news/can-ai-models-think-creatively-scientists-fed-them-fake-universes-to-find-out/"
+      "title": "Anthropic 发布智能体团队规模化研究报告",
+      "plain": "Anthropic 发布关于规模化智能体团队的研究长文，称截至 2026 年 10 月内部平台约有 43…",
+      "source": "Anthropic",
+      "time": "2026-12-15T07:46:07.192Z",
+      "aihot": "https://aihot.news/items/bv46ydj3kaw23qpp6k5zebenc",
+      "original": "https://www.anthropic.com/institute/scaling-agents"
     },
     {
       "sec": "papers",
-      "title": "Voyage AI 发布 ilogs：用 LLM 实现更快的无损文本压缩",
-      "plain": "研究者做出一种新办法，能把长文本压得更小再原样还原，传输和存储都更省。",
-      "source": "Hacker News：AI 热帖",
-      "time": "2026-12-16T05:24:09.932Z",
-      "aihot": "https://aihot.news/items/j3wwajtuktcvl1qlk34ftgi25",
-      "original": "https://blog.voyageai.com/2026/12/15/way-faster-lossless-compression-with-llms/"
+      "title": "OpenAI 提出动态怪机编程技术，GPT‑6 Cyber 在 NGINX 漏洞测试中每次都实现代码执行",
+      "plain": "OpenAI 描述了一种新的利用技术“动态怪机编程”：让模型在漏洞利用运行期间读取目标的实时堆内存状态并动态定制 …",
+      "source": "OpenAI 官网动态",
+      "time": "2026-12-15T18:22:15.944Z",
+      "aihot": "https://aihot.news/items/e0loonoj1hlq2nooy5e5v9319",
+      "original": "https://openai.com/index/dynamic-weird-machine-programming"
     },
     {
       "sec": "tips",
-      "title": "MiniCPM5 本地部署实用指南",
-      "plain": "想在本机跑 MiniCPM5？这篇指南从装环境到调参数一步步讲，照着做就行。",
-      "source": "X：面壁智能 OpenBMB (@OpenBMB)",
-      "time": "2026-12-16T07:11:02.068Z",
-      "aihot": "https://aihot.news/items/ya4dctcuvd4vndrjbne03keqi",
-      "original": "https://x.com/OpenBMB/status/2133090201618821180"
+      "title": "实测 OpenAI Skydive：语音操控桌面、额度成本与省额度用法",
+      "plain": "作者实测 OpenAI 新推出的桌面操作功能 Skydive，全程不碰键鼠完成改错字、刷 X 记选题、剪映剪视频…",
+      "source": "X：卡尔的 AI 沃茨 (@aiwarts)",
+      "time": "2026-12-16T14:23:02.667Z",
+      "aihot": "https://aihot.news/items/h3jv5wnsib4aqtf3ulkft0cjr",
+      "original": "https://x.com/aiwarts/status/2133205921606275227"
     },
     {
       "sec": "tips",
-      "title": "OpenAI 工程师分享用 AI 智能体开发复杂项目的五步法",
-      "plain": "OpenAI 工程师分享五步做复杂项目：先说清目标，再拆活、检查、改错、重复。",
-      "source": "IT之家·人工智能",
-      "time": "2026-12-16T02:07:22.740Z",
-      "aihot": "https://aihot.news/items/eblyzobfimzgd1jx0xad2ldq9",
-      "original": "https://www.ithome.com/1/042/569.htm"
-    },
-    {
-      "sec": "tips",
-      "title": "Addy Osmani 分享用 Claude Code 构建应用的 10 条实践方法",
-      "plain": "一位资深开发者总结了十条用 AI 写应用的经验，重点是先说需求、再小步检查。",
-      "source": "X：Addy Osmani (@addyosmani)",
-      "time": "2026-12-15T07:23:06.966Z",
-      "aihot": "https://aihot.news/items/s1mh7gnyoxtndgpp8nkrk1zth",
-      "original": "https://x.com/addyosmani/status/2132737146096353512"
+      "title": "Vercel 详解 WebMCP：让网页把功能以工具形式暴露给 AI Agent 的浏览器 API",
+      "plain": "Vercel 发文详解 WebMCP，一个由 Microsoft 和 Google 工程师通过 W3C 提出的实验…",
+      "source": "Vercel AI 动态",
+      "time": "2026-12-16T19:57:23.084Z",
+      "aihot": "https://aihot.news/items/gitnosb98u9b44ladv7w93mue",
+      "original": "https://vercel.com/blog/making-the-web-agent-native-with-webmcp"
     },
     {
       "sec": "tips",
       "title": "实测分享 GPT-6.3 Astra 的 5 种多模态玩法，从笔迹还原到自动配音",
-      "plain": "有人试出 AI 的五种好玩用法：认手写笔迹、给视频配音、看图做动画等。",
-      "source": "公众号：数字生命卡兹克",
+      "plain": "作者团队实测整理 GPT-6.3 Astra 原生视频与音频理解能力的 5 种玩法，包括动作还原笔迹与碎纸复原…",
+      "source": "公众号",
       "time": "2026-12-16T00:01:13.606Z",
       "aihot": "https://aihot.news/items/bg38c13zwbppoy0q57ac0qlma",
       "original": "https://mp.weixin.qq.com/s/R4OlnD1vV3ZhqfVGsX_7QQ"
     },
     {
       "sec": "tips",
-      "title": "Google Cloud 上为 AI Agent 实现撤销：Command-Z 实践",
-      "plain": "给 AI 助手加个「撤销键」，做错了能一键退回上一步，配置方法有了现成示例。",
-      "source": "Google AI（DEV 专栏）",
-      "time": "2026-12-14T16:56:23.102Z",
-      "aihot": "https://aihot.news/items/fo3an201p2513vbw6u314shnu",
-      "original": "https://dev.to/googleai/command-z-undo-for-ai-agents-on-google-cloud-8h4"
+      "title": "Apple 27.3 软件更新带来 Siri AI 10 项实用技巧，新增四种语言支持",
+      "plain": "Apple 发布 27.3 软件更新，Siri AI 新增邮件批量整理（单次最多 1000 封）、照片整理…",
+      "source": "Apple",
+      "time": "2026-12-14T18:23:06.484Z",
+      "aihot": "https://aihot.news/items/oa9pxaczgofbue8lw0a2xropy",
+      "original": "https://www.apple.com/newsroom/2026/12/things-to-try-with-siri-ai/"
+    },
+    {
+      "sec": "tips",
+      "title": "GPT-6.3 Astra 20种玩法整理：从3D复原到手写机器码，附原版提示词",
+      "plain": "作者整理了GPT-6.3 Astra发布后四天内全网出现的20类玩法，包括3D复原苏特罗浴场与《清明上河图》…",
+      "source": "公众号",
+      "time": "2026-12-17T02:42:12.778Z",
+      "aihot": "https://aihot.news/items/vkq52squerh8l4bxokif6f5ok",
+      "original": "https://mp.weixin.qq.com/s/VK7h4k-mO3H8vQXetblctQ"
+    },
+    {
+      "sec": "tips",
+      "title": "作者为 GPT-6.3 Astra 持久模式手搓自我打分提示语",
+      "plain": "作者为 GPT-6.3 Astra Persistent Mode（持久模式）编写了一个新提示语…",
+      "source": "X：卡尔的 AI 沃茨 (@aiwarts)",
+      "time": "2026-12-12T03:27:07.201Z",
+      "aihot": "https://aihot.news/items/l838nwkh4c0nd0x9o15ws8vl4",
+      "original": "https://x.com/aiwarts/status/2131591452425912595"
     }
   ],
   "weekly": []
