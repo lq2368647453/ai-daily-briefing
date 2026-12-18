@@ -1,10 +1,10 @@
 {
   "report": {
-    "date": "2026-12-17",
-    "weekday": "星期四",
-    "scope": "内容取自 AI HOT 日报（2026-12-17）。以下为当日精选，覆盖五个版块，每条均标注北京时间。",
+    "date": "2026-12-18",
+    "weekday": "星期五",
+    "scope": "内容取自 AI HOT 日报（2026-12-18）。以下为当日精选，覆盖五个版块，每条均标注北京时间。",
     "sourceName": "AI HOT",
-    "sourceUrl": "https://aihot.news/daily/2026-12-17"
+    "sourceUrl": "https://aihot.news/daily/2026-12-18"
   },
   "sections": [
     {
@@ -46,237 +46,237 @@
   "items": [
     {
       "sec": "models",
-      "title": "Meta 发布 Muse Video 2 与 Muse Image 2，视频模型登顶多项榜单",
-      "plain": "Meta 出了新视频和图片生成模型，视频在多个权威榜单拿了第一，能生成音画同步的短视频。",
-      "source": "IT之家·人工智能",
-      "time": "2026-12-17T08:03:30.389Z",
-      "aihot": "https://aihot.news/items/zrziq3xaraft2j3z9sryui0z7",
-      "original": "https://www.ithome.com/1/043/500.htm"
+      "title": "Mistral 发布 Mistral 5 Nano 与 Flash 预览版，与 NVIDIA 合作开源",
+      "plain": "法国 Mistral 发布两款开源新模型，小的能塞进一张显卡，大的性能接近顶尖闭源模型。",
+      "source": "Mistral AI：News（网页）",
+      "time": "2026-12-17T18:34:14.527Z",
+      "aihot": "https://aihot.news/items/bjcwenk1d25weuy0sk1948562",
+      "original": "https://mistral.ai/news/mistral-5/"
     },
     {
       "sec": "models",
-      "title": "谷歌发布 Gemini Live Duplex 1 与 Gemini Live 1 音频模型",
-      "plain": "谷歌发布两款语音模型，能边听边说地跟人实时对话，回应更自然，被打断也能接得上。",
-      "source": "IT之家·人工智能",
-      "time": "2026-12-16T23:11:15.837Z",
-      "aihot": "https://aihot.news/items/awsdgkmlrsmuss7ks32hirvbg",
-      "original": "https://www.ithome.com/1/043/187.htm"
+      "title": "Meta 发布语音到语音模型 Muse Realtime Voice 并开放开发者使用",
+      "plain": "Meta 推出能直接听声音、开口回话的新模型，不用先转文字，聊天反应只要几百毫秒。",
+      "source": "Meta AI：Research Blog（网页）",
+      "time": "2026-12-17T18:06:02.925Z",
+      "aihot": "https://aihot.news/items/kx01o941ddigcat4ktxoam38c",
+      "original": "https://research.meta.ai/blog/muse-realtime-voice"
     },
     {
       "sec": "models",
-      "title": "Google 发布 Gemini Titanium 网络安全模型",
-      "plain": "谷歌做了个专抓安全问题的新模型，找浏览器漏洞的数量是同类产品的五倍。",
-      "source": "Latent Space（RSS）",
-      "time": "2026-12-17T09:10:06.400Z",
-      "aihot": "https://aihot.news/items/ofvwepo1gpqq7yomnchfwnix7",
-      "original": "https://latent.space/p/ainews-gemini-titanium-frontier-blue-red-team-cybersecurity/"
+      "title": "Thinking Machines 发布实时 AI 模型 Inkling Interaction 限量预览",
+      "plain": "Thinking Machines 放出新模型试玩，能边听边说，还会自己判断什么时候插话。",
+      "source": "TechCrunch：AI（RSS）",
+      "time": "2026-12-18T01:38:01.932Z",
+      "aihot": "https://aihot.news/items/a7627pgxo3v36m2tpw3dbrjfo",
+      "original": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/"
     },
     {
       "sec": "models",
-      "title": "腾讯混元发布 Hy Image3.5 专业图像生成模型，支持 Agentic 创作",
-      "plain": "腾讯混元出了新的画图模型，能听懂复杂要求出图，还能局部改图、抠出透明背景。",
-      "source": "公众号：腾讯混元",
-      "time": "2026-12-17T02:44:34.106Z",
-      "aihot": "https://aihot.news/items/cf5bvnhkgpr8rdss95dw856bz",
-      "original": "https://mp.weixin.qq.com/s/-QoneSVOidO5HAzHU0A8yg"
-    },
-    {
-      "sec": "models",
-      "title": "Perplexity 发布安全检测决策模型 Guardian 1 Decider",
-      "plain": "Perplexity 出了个专门判断安全风险的模型，能帮平台快速识别可疑内容和操作。",
+      "title": "Perplexity 发布 Hydra 1 Flash：321B 开放权重研究模型",
+      "plain": "Perplexity 开源了一款擅长查资料的大模型，支持超长文章，谁都能免费拿来用。",
       "source": "MarkTechPost（RSS）",
-      "time": "2026-12-17T05:40:23.208Z",
-      "aihot": "https://aihot.news/items/bn8305o39dljlutto03v1k4vt",
-      "original": "https://www.marktechpost.com/2026/12/16/perplexity-guardian-1-decider-security-detection-model/"
+      "time": "2026-12-17T14:51:25.698Z",
+      "aihot": "https://aihot.news/items/zd5w0fgw1nqvvliqp2aenetg1",
+      "original": "https://www.marktechpost.com/2026/12/17/perplexity-releases-hydra-1-flash-a-321b-open-weight-research-model/"
+    },
+    {
+      "sec": "models",
+      "title": "Google DeepMind 发布开源多模态嵌入模型 EmbeddingGemma for Biomedicine",
+      "plain": "谷歌开源一款医疗专用模型，能把病历、影像和基因数据放在一起检索，医院可离线使用。",
+      "source": "Google Blog：AI（RSS）",
+      "time": "2026-12-17T17:09:06.157Z",
+      "aihot": "https://aihot.news/items/dfawksxjc0ywzao3smt4awwu5",
+      "original": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/"
     },
     {
       "sec": "products",
-      "title": "OpenAI 发布 Skydive 实时语音电脑操作模式，响应比旧方案快 17-26 倍",
-      "plain": "OpenAI 推出语音操控电脑的新模式，动动嘴就能点鼠标、改文件，比老办法快十几倍。",
-      "source": "Latent Space（RSS）",
-      "time": "2026-12-15T07:52:10.110Z",
-      "aihot": "https://aihot.news/items/eh0iexf5y3vo9ix7gvnu7ulle",
-      "original": "https://latent.space/p/ainews-template-substack-style-6ccd999f58f86e89/"
+      "title": "Factory 在 Workstreams 中推出自主多智能体研究功能 Autoresearch",
+      "plain": "Factory 新功能让多个 AI 分工查资料、同时验证想法，还能自动算花了多少钱。",
+      "source": "Factory 研究 / 产品（RSS）",
+      "time": "2026-12-17T18:56:03.832Z",
+      "aihot": "https://aihot.news/items/n6v3xarvnu83c2ls1f7fvkutl",
+      "original": "https://factory.com/news/autoresearch"
     },
     {
       "sec": "products",
-      "title": "Gemini 智能体在美加澳韩四国免费开放，覆盖 Android、iOS、网页及桌面端",
-      "plain": "谷歌的智能助手在四国免费开放，手机、电脑、网页都能用，能帮你跨应用做事。",
-      "source": "X：Gemini (@GeminiApp)",
-      "time": "2026-12-16T20:34:05.313Z",
-      "aihot": "https://aihot.news/items/xi5t6v9mdor3mskx1ww949hqg",
-      "original": "https://x.com/GeminiApp/status/2133299363611046268"
+      "title": "Lovable 支持用提示词构建原生 iOS 和 Android 应用",
+      "plain": "Lovable 现在能用一句话做出真正装在手机上的 App，不再只是网页，安卓苹果都支持。",
+      "source": "TechCrunch：AI（RSS）",
+      "time": "2026-12-17T18:34:12.384Z",
+      "aihot": "https://aihot.news/items/wdha55fthseujofx8kgbymayi",
+      "original": "https://techcrunch.com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps/"
     },
     {
       "sec": "products",
-      "title": "Claude Code 推出 /ship 命令，自动提交、开 PR 并跟进最长七天",
-      "plain": "Claude 写代码工具加了个一键发布命令，自动提交代码、建合并请求，还能跟进一周。",
-      "source": "X：Ado Kukic（Anthropic 开发者关系，Claude Code） (@adocomplete)",
-      "time": "2026-12-16T19:02:04.354Z",
-      "aihot": "https://aihot.news/items/tepa6oak2kf41it4hgeo3zr4y",
-      "original": "https://x.com/adocomplete/status/2133275980990914957"
+      "title": "Claude Sheets 正式全量开放，新增连接刷新与动态场景功能",
+      "plain": "Claude 的表格功能全面开放，说一句话就能生成带标签和公式的表格，免费用户也能用。",
+      "source": "Claude 应用发布说明",
+      "time": "2026-12-18T00:06:08.479Z",
+      "aihot": "https://aihot.news/items/pmlhuzml8a18udw528bxkzvg2",
+      "original": "https://claude.com/changelog/claude-sheets-is-generally-available"
     },
     {
       "sec": "products",
-      "title": "Sakana AI 发布 Sakana Code 开源编码 Agent 与 Fugu Max v2 编排模型",
-      "plain": "日本 Sakana 公司开源了写代码助手和配套调度模型，团队可以自己搭一套编程帮手。",
-      "source": "Sakana AI：Blog（网页）",
-      "time": "2026-12-15T01:40:10.415Z",
-      "aihot": "https://aihot.news/items/i61lr1grz1yxgikhrvdru95ba",
-      "original": "https://sakana.ai/sakana-code-release/"
+      "title": "Suno 发布 Spin 实时改歌功能，iOS 与 Android 端已可用",
+      "plain": "Suno 上线新玩法，唱歌时随时换人声、节奏和歌词，改完立刻能听到效果。",
+      "source": "Suno：Blog（网页）",
+      "time": "2026-12-17T17:34:17.036Z",
+      "aihot": "https://aihot.news/items/g6swewpgw7ej4hu4jhsbmwccm",
+      "original": "https://suno.com/blog/start-a-spin-a-new-way-to-create-on-suno"
     },
     {
       "sec": "products",
-      "title": "火山引擎发布全托管 Agent 平台火山 Managed Agents",
-      "plain": "火山引擎推出托管服务，企业不用自己搭环境就能直接跑 AI 助手，省心也省钱。",
-      "source": "公众号：火山引擎",
-      "time": "2026-12-17T07:12:04.520Z",
-      "aihot": "https://aihot.news/items/uqgp07f6566fs1jcd6zmdl056",
-      "original": "https://mp.weixin.qq.com/s/MvQ2vfJhgR0aFXB6tz2-pg"
-    },
-    {
-      "sec": "products",
-      "title": "Meta 在美国以测试版上线 Muse 智能眼镜助手",
-      "plain": "Meta 的智能眼镜在美国开始小范围试用，戴上后能直接用声音问问题、拍照识别。",
-      "source": "The Verge：AI（RSS）",
-      "time": "2026-12-16T19:28:01.679Z",
-      "aihot": "https://aihot.news/items/f00u4pxyiff1sldqm0p0p4iy2",
-      "original": "https://www.theverge.com/ai-artificial-intelligence/1057612/meta-ray-ban-ai-glasses-muse"
-    },
-    {
-      "sec": "industry",
-      "title": "谷歌与FTC和解：缴10亿美元罚款，学校可停用AI工具",
-      "plain": "谷歌和美国监管机构和解，交十亿美元罚款，学校以后可以关掉搜索里的 AI 功能。",
+      "title": "开发者开源 iPhone 智能体 Poki：语音操控真实 iOS 应用",
+      "plain": "有人开源了 iPhone 上的语音助手，动嘴就能刷应用、点屏幕，不用手操作。",
       "source": "IT之家·人工智能",
-      "time": "2026-12-16T23:28:05.598Z",
-      "aihot": "https://aihot.news/items/isp0mdpetpp401f0jtvq2f33p",
-      "original": "https://www.ithome.com/1/043/192.htm"
+      "time": "2026-12-18T04:01:19.665Z",
+      "aihot": "https://aihot.news/items/jc71ingwtz5dg2xrjm5dsgi1v",
+      "original": "https://www.ithome.com/1/043/939.htm"
+    },
+    {
+      "sec": "products",
+      "title": "ChatGPT 与 dot 连接 iPhone 应用",
+      "plain": "ChatGPT 能连上苹果手机里的提醒事项、家庭、联系人和闹钟，一句话就能安排生活。",
+      "source": "X：ChatGPT (@ChatGPT)",
+      "time": "2026-12-18T02:33:03.773Z",
+      "aihot": "https://aihot.news/items/ofqpc56muic1eydohgfbmlnys",
+      "original": "https://x.com/ChatGPT/status/2133750214498587071"
     },
     {
       "sec": "industry",
-      "title": "Stripe 联合创始人谈 75 亿美元收购 OpenRouter 的原因",
-      "plain": "支付巨头 Stripe 花 75 亿美元买下模型平台 OpenRouter，看中了它帮人挑模型的能力。",
-      "source": "X：Alex Heath (@alexeheath)",
-      "time": "2026-12-17T01:44:01.991Z",
-      "aihot": "https://aihot.news/items/zw5t7zmn697a5jvw8k98toqx3",
-      "original": "https://x.com/alexeheath/status/2133374305459372067"
+      "title": "Anthropic 发布 Claude Conjectures 并提供 1 亿美元资助科学家验证 AI 生成的生物学猜想",
+      "plain": "Anthropic 让 AI 从基因数据里找出数百条生物学猜想，还拿出上亿美元请科学家验证。",
+      "source": "X：Dario Amodei (@DarioAmodei)",
+      "time": "2026-12-17T20:20:02.206Z",
+      "aihot": "https://aihot.news/items/cuyobrnr0tj0xwvixkqnaupvn",
+      "original": "https://x.com/DarioAmodei/status/2133656852638634030"
     },
     {
       "sec": "industry",
-      "title": "OpenAI Skydive 发布不到 24 小时被逆向，开源平替 Freefall 与 Opensky 涌现",
-      "plain": "OpenAI 的语音控电脑功能刚发布一天就被拆解，网上已经冒出好几个免费替代版本。",
+      "title": "英伟达承诺维持 Hugging Face 中立性，回应近 130 亿美元收购疑虑",
+      "plain": "英伟达表示不会把 Hugging Face 变成自家专用平台，仍对所有系统开放，打消外界疑虑。",
       "source": "IT之家·人工智能",
-      "time": "2026-12-17T01:59:01.700Z",
-      "aihot": "https://aihot.news/items/npy88u7u4bjnve9mkw5jipox6",
-      "original": "https://www.ithome.com/1/043/225.htm"
+      "time": "2026-12-18T00:06:09.394Z",
+      "aihot": "https://aihot.news/items/b1hdgv1awmky7sbwaeq18ryn5",
+      "original": "https://www.ithome.com/1/043/806.htm"
     },
     {
       "sec": "industry",
-      "title": "阿里 MaaS ARR 突破 300 亿元，提前 3 个月完成财年目标",
-      "plain": "阿里云卖模型服务的年收入突破三百亿元，比原计划提前三个月完成全年目标。",
+      "title": "Replit 约 1.1 亿美元收购开源 AI 编程智能体 Cline",
+      "plain": "Replit 花约 1.1 亿美元买下开源编程助手 Cline 的团队，这是它迄今最大的一笔收购。",
       "source": "IT之家·人工智能",
-      "time": "2026-12-17T11:35:13.691Z",
-      "aihot": "https://aihot.news/items/hgtr2op5higxg5pmxlio497ss",
-      "original": "https://www.ithome.com/1/043/708.htm"
+      "time": "2026-12-17T05:31:29.408Z",
+      "aihot": "https://aihot.news/items/hzzvhcep6xxb2qknzj5ghax1y",
+      "original": "https://www.ithome.com/1/043/340.htm"
     },
     {
       "sec": "industry",
-      "title": "Anthropic 联合 Arm 开发 MHS 模型硬件标准，让 AI 智能体操控物理设备",
-      "plain": "Anthropic 和芯片公司 Arm 一起定标准，让 AI 助手能直接操控真实世界的机器设备。",
+      "title": "国家能源局预计 2030 年中国算力用电将达 8000 亿千瓦时",
+      "plain": "国家能源局预计，到 2030 年中国算力用电约占全社会用电的 6%，相当于八个三峡。",
       "source": "IT之家·人工智能",
-      "time": "2026-12-17T01:43:01.464Z",
-      "aihot": "https://aihot.news/items/x3v4i6phm77o9uysapjz0vmq1",
-      "original": "https://www.ithome.com/1/043/217.htm"
+      "time": "2026-12-17T15:07:03.915Z",
+      "aihot": "https://aihot.news/items/q9m96m7sh1fam6zbpjxklj6bw",
+      "original": "https://www.ithome.com/1/043/771.htm"
     },
     {
       "sec": "industry",
-      "title": "OpenAI：更多网站放行 ChatGPT 智能体，头部站点屏蔽率降幅超一半",
-      "plain": "越来越多网站不再拦 ChatGPT 助手，被挡的比例降了一半多，自动办事更顺了。",
-      "source": "IT之家·人工智能",
-      "time": "2026-12-17T00:36:06.642Z",
-      "aihot": "https://aihot.news/items/bmw1u8h2lgbscs6kk2ablee2m",
-      "original": "https://www.ithome.com/1/043/207.htm"
-    },
-    {
-      "sec": "papers",
-      "title": "Axiom 用 Lean 证明 OpenSSL TLS 1.3 客户端正确性",
-      "plain": "研究团队用严格方法验证了加密通信软件的关键代码，确认它不会出安全漏洞。",
+      "title": "美光2027年HBM供应已售罄",
+      "plain": "美光说 2027 年要配给 AI 芯片的高速内存已经全卖光了，价格和数量都定死了。",
       "source": "X：Rohan Paul (@rohanpaul_ai)",
-      "time": "2026-12-16T18:31:08.229Z",
-      "aihot": "https://aihot.news/items/avlp355kqiat0l2nkguqi7wds",
-      "original": "https://x.com/rohanpaul_ai/status/2133267097061081383"
+      "time": "2026-12-18T00:28:02.245Z",
+      "aihot": "https://aihot.news/items/pkkn7vd2oxkd05niw0kkjs8px",
+      "original": "https://x.com/rohanpaul_ai/status/2133714359121776755"
     },
     {
       "sec": "papers",
-      "title": "Anthropic 研究：AI 尚未冲击美国就业，但高暴露行业生产率增速明显更快",
-      "plain": "Anthropic 研究发现 AI 还没抢走工作，但用得多的行业干活速度明显更快。",
-      "source": "The Decoder：AI News（RSS）",
-      "time": "2026-12-16T17:49:03.082Z",
-      "aihot": "https://aihot.news/items/o9ycozm69dm4h19yogr9upzng",
-      "original": "https://the-decoder.com/ai-isnt-killing-us-jobs-yet-anthropic-says/"
+      "title": "斯坦福研究调查1853名美国聊天机器人用户 发现收益与代价并存",
+      "plain": "斯坦福调查了 1853 名美国用户，发现聊天机器人确实省时省钱，但也有代价。",
+      "source": "Stanford HAI News（网页）",
+      "time": "2026-12-17T23:22:05.649Z",
+      "aihot": "https://aihot.news/items/izveg77efjs6f5eczqyl6i12w",
+      "original": "https://hai.stanford.edu/news/most-americans-who-use-ai-chatbots-say-theyre-benefiting"
     },
     {
       "sec": "papers",
-      "title": "DeepMind 论文：视频模型可从提示词示例学习新任务",
-      "plain": "谷歌研究发现，视频模型看几个例子就能学会新任务，不用重新训练。",
-      "source": "X：Rohan Paul (@rohanpaul_ai)",
-      "time": "2026-12-15T01:42:04.250Z",
-      "aihot": "https://aihot.news/items/cj6grap7xkfwy38aid484q3th",
-      "original": "https://x.com/rohanpaul_ai/status/2132645566119358579"
+      "title": "蚂蚁与南大发布 EvolveOR：Ling 智能体在 555 道运筹优化开放实例上超越 224 道 BKS",
+      "plain": "蚂蚁和南京大学做出一套让 AI 解运筹难题的方法，555 道题中有 224 道刷新了已知最好成绩。",
+      "source": "公众号：蚂蚁百灵（Ling）",
+      "time": "2026-12-18T02:30:59.038Z",
+      "aihot": "https://aihot.news/items/dl3a4h0a9600wiezx1g7z09bg",
+      "original": "https://mp.weixin.qq.com/s/e2B46OTNdiB0XuJSq855Eg"
     },
     {
       "sec": "papers",
-      "title": "Artificial Analysis：推理努力对模型得分影响可超过模型间差距",
-      "plain": "评测发现，让模型多想一会儿带来的分数提升，可能比换成更强模型还大。",
-      "source": "X：Artificial Analysis (@ArtificialAnlys)",
-      "time": "2026-12-15T02:44:11.407Z",
-      "aihot": "https://aihot.news/items/brlzwc0lupf3k8e83cfvikz4y",
-      "original": "https://x.com/ArtificialAnlys/status/2132666233858539805"
+      "title": "Hugging Face 开源 SmolSwarm：用自蒸馏训练智能体协作",
+      "plain": "Hugging Face 开源了一套训练方法，让几个小模型学会分工合作，效果靠自己摸索出来。",
+      "source": "Hugging Face 官方团队博客",
+      "time": "2026-12-17T15:37:04.302Z",
+      "aihot": "https://aihot.news/items/mc4rnfidtifr32ixse01v04ks",
+      "original": "https://huggingface.co/blog/smolswarm"
+    },
+    {
+      "sec": "papers",
+      "title": "Arena 对比模型能力与安全：闭源模型双领先",
+      "plain": "Arena 对比发现，不公开代码的模型在能力和安全性两项排名里都更靠前。",
+      "source": "X：Arena (@arena)",
+      "time": "2026-12-17T16:44:02.233Z",
+      "aihot": "https://aihot.news/items/wf4vfaawcvtci9ispai1728b5",
+      "original": "https://x.com/arena/status/2133602275574882428"
     },
     {
       "sec": "tips",
-      "title": "Anthropic 重新思考 Claude Code 最佳实践：从提示词转向环境配置",
-      "plain": "Anthropic 说用好写代码助手的关键不是写复杂指令，而是把工作环境和规则先配好。",
-      "source": "Anthropic：Claude.dev 开发者博客（RSS）",
-      "time": "2026-12-16T16:02:08.736Z",
-      "aihot": "https://aihot.news/items/ntizvj87evs5jobc3ss85yi4f",
-      "original": "https://claude.dev/blog/rethinking-claude-code-best-practices/"
+      "title": "Anthropic 总结六家团队评测新模型的四个最佳实践",
+      "plain": "Anthropic 请六家真实公司试新模型，总结出四个靠谱的测试办法：用真活、测全档位、看细节、常查标准。",
+      "source": "Claude：Blog（网页）",
+      "time": "2026-12-17T18:48:04.074Z",
+      "aihot": "https://aihot.news/items/pvf38dd8yh9rcon0193snydvz",
+      "original": "https://claude.com/blog/how-teams-evaluate-new-models"
     },
     {
       "sec": "tips",
-      "title": "n8n 如何打造契合公司价值观的 AI SDR",
-      "plain": "有人分享了怎么用自动化工具训练销售助手，让它按公司的说话风格和规矩干活。",
-      "source": "n8n Blog",
-      "time": "2026-12-17T08:20:13.855Z",
-      "aihot": "https://aihot.news/items/o3z99w5dpwxtae0y62udgo0e0",
-      "original": "https://blog.n8n.io/how-we-built-an-ai-sdr-that-aligns-with-our-company-values/"
+      "title": "SynthID 如何在 AI 文本中隐藏水印，以及为何跳过代码",
+      "plain": "谷歌讲清楚怎么把看不见的标记藏进 AI 写的文字里，还能查出是不是机器生成。",
+      "source": "Google AI（DEV 专栏）",
+      "time": "2026-12-17T21:44:01.949Z",
+      "aihot": "https://aihot.news/items/hn4i29qnlpscbaaw5pto3ctq2",
+      "original": "https://dev.to/googleai/how-synthid-hides-a-watermark-in-ai-text-and-why-it-skips-code-475d"
     },
     {
       "sec": "tips",
-      "title": "实测 OJO 2.0：用设计总监 Glim 给设计 Agent 挑刺",
-      "plain": "实测给设计助手配了个挑刺专家，能像设计总监一样指出问题，改稿更准。",
-      "source": "公众号：卡尔的AI沃茨",
-      "time": "2026-12-16T13:33:44.760Z",
-      "aihot": "https://aihot.news/items/fnfthtiru5nudft3ld2z0eetv",
-      "original": "https://mp.weixin.qq.com/s/z9svGzS-EZMV1lrBXldRlA"
-    },
-    {
-      "sec": "tips",
-      "title": "Meta 如何匿名化非结构化数据：六步框架与 PriNER 识别器",
-      "plain": "Meta 分享了给资料去隐私的六步做法，先把姓名、地址这类信息找出来再处理掉。",
-      "source": "Meta Engineering Blog（RSS）",
-      "time": "2026-12-17T00:36:05.691Z",
-      "aihot": "https://aihot.news/items/zf7f4p86y8zgnhibt1hk9w600",
-      "original": "https://engineering.fb.com/2026/12/16/security/a-framework-for-anonymizing-unstructured-data/"
-    },
-    {
-      "sec": "tips",
-      "title": "如何用 evals 让 GitHub Copilot 更有效",
-      "plain": "想让代码助手更听话，关键是先准备一批测试题，改一次测一次，别靠感觉调。",
+      "title": "GitHub Copilot Fusion 如何选模型：Copilot Day 12 个高频问题解答",
+      "plain": "GitHub 解答 Copilot 的 12 个常见问题，教你怎么按任务难度自动挑合适的模型。",
       "source": "GitHub Blog",
-      "time": "2026-12-16T17:51:42.794Z",
-      "aihot": "https://aihot.news/items/b4wisvf5faya7y7rwbzc37951",
-      "original": "https://blog.github.com/ai-and-ml/github-copilot/how-to-use-evals-to-make-github-copilot-more-effective/"
+      "time": "2026-12-17T23:48:02.939Z",
+      "aihot": "https://aihot.news/items/qe6p73acxzc6e8q6omgtlzq9f",
+      "original": "https://blog.github.com/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day/"
+    },
+    {
+      "sec": "tips",
+      "title": "LangChain 如何为编码 Agent 重构 LangSmith CLI",
+      "plain": "LangChain 把命令行工具按程序员的习惯重做了一遍，报错直接给修复命令，失败能自动重试。",
+      "source": "LangChain：Blog（RSS）",
+      "time": "2026-12-18T01:24:02.307Z",
+      "aihot": "https://aihot.news/items/bxtixwqot5sd2uzt2r4n4nv3l",
+      "original": "https://www.langchain.com/blog/building-a-cli-for-coding-agents"
+    },
+    {
+      "sec": "tips",
+      "title": "AI 智能体动用了你的钱，责任该由谁承担？",
+      "plain": "银行开始写进条款：你授权 AI 动账户里的钱，出了问题自己负责，用之前要看清。",
+      "source": "The Verge：AI（RSS）",
+      "time": "2026-12-17T13:55:12.004Z",
+      "aihot": "https://aihot.news/items/lysh94o7a20jdee69j4ypx4ex",
+      "original": "https://www.theverge.com/report/1057810/ai-agents-liability-banking-shopping-law"
+    },
+    {
+      "sec": "tips",
+      "title": "Hamel Husain：AI 基准测试的谎言与陷阱",
+      "plain": "有技术作者提醒，很多 AI 排行榜题目和评分都有错，排名好看不代表真聪明。",
+      "source": "Hamel Husain 长文（网页）",
+      "time": "2026-12-17T22:39:01.593Z",
+      "aihot": "https://aihot.news/items/vjsv6vu8nyzmnz5rkn71o0ovc",
+      "original": "https://hamel.dev/blog/posts/benchmarks/index.html"
     }
   ],
   "weekly": []
