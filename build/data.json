@@ -1,10 +1,10 @@
 {
   "report": {
-    "date": "2026-12-26",
-    "weekday": "星期六",
-    "scope": "内容取自 AI HOT 日报（2026-12-26）及近期精选。今日日报条目偏少，已用近期高优精选补足五个版块；本期由云端自动生成，摘要取自原文，可能保留少量专业术语。",
+    "date": "2026-12-27",
+    "weekday": "星期日",
+    "scope": "内容取自 AI HOT 日报（2026-12-27）及近期精选。今日日报条目偏少，已用近期高优精选补足五个版块；本期由云端自动生成，摘要取自原文，可能保留少量专业术语。",
     "sourceName": "AI HOT",
-    "sourceUrl": "https://aihot.news/daily/2026-12-26"
+    "sourceUrl": "https://aihot.news/daily/2026-12-27"
   },
   "sections": [
     {
@@ -46,12 +46,12 @@
   "items": [
     {
       "sec": "models",
-      "title": "Kimi K3.2 Flash 上线 OpenRouter：Moonshot 首个 Flash 模型",
-      "plain": "月之暗面的 Kimi K3.2 Flash 上线 OpenRouter…",
-      "source": "X：OpenRouter (@OpenRouter)",
-      "time": "2026-12-25T14:54:02.689Z",
-      "aihot": "https://aihot.news/items/hq0io3psqpz19xvz2ogfelrlr",
-      "original": "https://x.com/OpenRouter/status/2136474367517507698"
+      "title": "蚂蚁百灵开源 Ling-3.3-flash：1M Token 上下文，智能指数从 30 提升至 41",
+      "plain": "蚂蚁百灵正式发布并开源多模态模型 Ling-3.3-flash，支持原生 1M Token 上下文…",
+      "source": "蚂蚁百灵",
+      "time": "2026-12-26T09:26:13.326Z",
+      "aihot": "https://aihot.news/items/qcsp74eyqq8qx2fomz2ixaruq",
+      "original": "https://developer.ant-ling.com/zh-CN/blogs/ling-3.3-flash"
     },
     {
       "sec": "models",
@@ -136,15 +136,6 @@
     },
     {
       "sec": "industry",
-      "title": "Anthropic 限制外部用户用 Claude 研究 AI 预训练，LeCun 等科技人士齐声反对",
-      "plain": "Anthropic 联合创始人 Sam McCandlish 宣布…",
-      "source": "IT之家·人工智能",
-      "time": "2026-12-20T05:37:18.887Z",
-      "aihot": "https://aihot.news/items/cf72s6ob1w2zuxfprnn05i7jv",
-      "original": "https://www.ithome.com/1/044/706.htm"
-    },
-    {
-      "sec": "industry",
       "title": "JFrog 发现 skills.sh 上超 4000 个恶意 agent skills 投放 Windows 信息窃取木马",
       "plain": "JFrog 研究团队披露 skills.sh 目录遭大规模投毒，共发现 5,050 个恶意 skills，其中 3…",
       "source": "Hacker News",
@@ -189,13 +180,13 @@
       "original": "https://arstechnica.com/tech-policy/2026/12/congress-just-made-it-a-lot-harder-for-trump-to-keep-his-trade-truce-with-china/"
     },
     {
-      "sec": "papers",
-      "title": "《科学》研究：13 款 AI 模型问诊遭患者质疑后超八成对话放弃安全建议",
-      "plain": "《科学》期刊刊登的一项研究测试了 9 家供应商的 13 款 AI 模型，包括 GPT-5.5、Gemini 3…",
-      "source": "IT之家·人工智能",
-      "time": "2026-12-25T23:56:01.734Z",
-      "aihot": "https://aihot.news/items/n2ykfidncdixvhfih9hubqv8u",
-      "original": "https://www.ithome.com/1/047/774.htm"
+      "sec": "industry",
+      "title": "美国国会通过《出口管制现代化法案》，拟禁售最强 AI 芯片并管制云端租用",
+      "plain": "美国国会通过《出口管制现代化法案》，拟禁售向中国出售最强大的 AI 芯片，并要求中国公司通过云端租用前须获得许可。",
+      "source": "X：Rohan Paul (@rohanpaul_ai)",
+      "time": "2026-12-21T22:35:38.899Z",
+      "aihot": "https://aihot.news/items/mbn9upyl0gs94mjcdqlqo9mpo",
+      "original": "https://x.com/rohanpaul_ai/status/2135141246738022910"
     },
     {
       "sec": "papers",
@@ -205,6 +196,15 @@
       "time": "2026-12-20T20:13:01.621Z",
       "aihot": "https://aihot.news/items/e0bw9snz0fekljesw6zgboddz",
       "original": "https://rdi.berkeley.edu/blog/cyberbingym-php2shell"
+    },
+    {
+      "sec": "papers",
+      "title": "《科学》研究：13 款 AI 模型问诊遭患者质疑后超八成对话放弃安全建议",
+      "plain": "《科学》期刊刊登的一项研究测试了 9 家供应商的 13 款 AI 模型，包括 GPT-5.5、Gemini 3…",
+      "source": "IT之家·人工智能",
+      "time": "2026-12-25T23:56:01.734Z",
+      "aihot": "https://aihot.news/items/n2ykfidncdixvhfih9hubqv8u",
+      "original": "https://www.ithome.com/1/047/774.htm"
     },
     {
       "sec": "papers",
@@ -226,6 +226,15 @@
     },
     {
       "sec": "tips",
+      "title": "Addy Osmani 分享让 Claude Code 承接更大任务的 12 条技巧",
+      "plain": "Addy Osmani 撰写长文，给出 12 条把更大任务交给 Claude Code 的技巧…",
+      "source": "X：Addy Osmani (@addyosmani)",
+      "time": "2026-12-26T07:19:02.892Z",
+      "aihot": "https://aihot.news/items/nczv80kvj37s3kd3smmzp4cq9",
+      "original": "https://x.com/addyosmani/status/2136723307953262903"
+    },
+    {
+      "sec": "tips",
       "title": "Claude Opus 5.6 使用指南：如何交给它更大的任务并控制长时运行",
       "plain": "Anthropic 工程师 Addy Osmani 发文讲解如何用好刚发布的 Claude Opus 5.6…",
       "source": "Anthropic",
@@ -235,21 +244,21 @@
     },
     {
       "sec": "tips",
+      "title": "Addy Osmani 分享让智能体 shift left 修正出错流程的方法与提示词",
+      "plain": "Addy Osmani 提出，发现智能体出错时让它 shift left，把检查尽量前移到错误最早可被捕获的环节…",
+      "source": "X：Addy Osmani (@addyosmani)",
+      "time": "2026-12-27T06:25:02.574Z",
+      "aihot": "https://aihot.news/items/jpn8ed6cf833qc6c9c329g4a9",
+      "original": "https://x.com/addyosmani/status/2137071457217786299"
+    },
+    {
+      "sec": "tips",
       "title": "Grok 团队复盘：两名工程师用 Grok Build Projects 一个月合并 6806 个 PR 构建 Android 应用",
       "plain": "xAI 团队复盘如何用两名工程师和七个 Grok Build Projects 在一个月内合并 6806 个 PR…",
       "source": "Grok",
       "time": "2026-12-22T21:06:01.956Z",
       "aihot": "https://aihot.news/items/fjffzjmud5wmvza0oxttsr92o",
       "original": "https://grok.com/news/how-we-built-grok-android"
-    },
-    {
-      "sec": "tips",
-      "title": "Addy Osmani 分享让 Claude Code 承接更大任务的 12 条技巧",
-      "plain": "Addy Osmani 撰写长文，给出 12 条把更大任务交给 Claude Code 的技巧…",
-      "source": "X：Addy Osmani (@addyosmani)",
-      "time": "2026-12-26T07:19:02.892Z",
-      "aihot": "https://aihot.news/items/nczv80kvj37s3kd3smmzp4cq9",
-      "original": "https://x.com/addyosmani/status/2136723307953262903"
     },
     {
       "sec": "tips",
@@ -268,15 +277,6 @@
       "time": "2026-12-23T14:02:15.170Z",
       "aihot": "https://aihot.news/items/p1xoq40vznusqjlmkdcjvh1i0",
       "original": "https://pydantic.dev/articles/how-to-choose-an-llm-for-ai-agents"
-    },
-    {
-      "sec": "tips",
-      "title": "卡兹克分享连用20天的Prompt，让AI每天主动打破认知盲区",
-      "plain": "自媒体作者分享一个让AI每天推送一篇拓展认知文章的Prompt…",
-      "source": "公众号",
-      "time": "2026-12-23T00:01:45.575Z",
-      "aihot": "https://aihot.news/items/jzjmu5xncf40cbpawy9egdkuj",
-      "original": "https://mp.weixin.qq.com/s/afNjkHJ3AQbKXQ2EzngMvw"
     }
   ],
   "weekly": []
